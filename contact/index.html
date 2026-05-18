@@ -316,10 +316,14 @@ section { padding: 70px 0; position: relative; scroll-margin-top: 80px; }
 .channel .label .val { color: var(--navy); font-size: 13px; }
 
 @media (max-width: 900px) {
-  .reach-grid { grid-template-columns: 1fr; }
+  .reach-grid {
+    display: flex; flex-direction: column-reverse;  /* heading + channels first, map after */
+    gap: 24px;
+  }
   .reach-map { min-height: 300px; }
   .reach-map iframe { min-height: 300px; }
-  .reach-channels { padding: 28px 22px; }
+  .reach-channels { padding: 28px 22px; text-align: center; }
+  .reach-channels .channels { text-align: left; }
   .channels { grid-template-columns: 1fr; }
 }
 @media (max-width: 540px) {

@@ -2377,9 +2377,41 @@ body.ribbon-active .scroll-progress { top: 36px; }
 @media (max-width: 1024px) {
   .hero          { padding: 64px 0 32px; min-height: auto; display: block; }
   .hero-inner    { grid-template-columns: 1fr; gap: 24px; }
-  .about-inner   { grid-template-columns: 1fr; gap: 40px; }
+  .about-inner   {
+    display: flex; flex-direction: column-reverse;  /* heading + body first, image after */
+    gap: 28px;
+  }
   .ratha-inner   { grid-template-columns: 1fr; gap: 40px; }
-  .wlf-inner     { grid-template-columns: 1fr; gap: 40px; }
+  .wlf-inner     {
+    display: flex; flex-direction: column-reverse;  /* heading + schedule first, image after */
+    gap: 28px;
+  }
+  /* Center-align section heading blocks on mobile for consistency */
+  .about-content,
+  .wlf-schedule {
+    text-align: center;
+  }
+  .about-content .read-more-toggle,
+  .about-content .btn,
+  .wlf-schedule .meta,
+  .wlf-schedule .schedule-list {
+    text-align: left;
+  }
+  .about-content .read-more-toggle,
+  .about-content > .btn {
+    display: inline-flex;
+  }
+  /* Trim hero: drop the 3 stat chips + slim down the Darśana card so the video breathes */
+  .hero-meta { display: none; }
+  .darshan-card {
+    padding: 18px 18px 16px;
+    margin-top: 14px;
+  }
+  .darshan-card h3 { font-size: 17px; margin-bottom: 10px; }
+  .darshan-card .schedule-row {
+    padding: 8px 0;
+    font-size: 13px;
+  }
   .seva-grid     { grid-template-columns: 1fr; }
   .live-grid     { grid-template-columns: 1fr; }
   .footer-grid   { grid-template-columns: 1fr 1fr; }
