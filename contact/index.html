@@ -242,9 +242,18 @@ section { padding: 70px 0; position: relative; scroll-margin-top: 80px; }
 .reach-grid {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
-  gap: 32px;
+  grid-template-areas:
+    "map head"
+    "map channels";
+  column-gap: 32px;
+  row-gap: 22px;
   align-items: stretch;
 }
+.reach-head     { grid-area: head; }
+.reach-map      { grid-area: map; }
+.reach-channels { grid-area: channels; }
+.reach-head .h-section { margin: 0 0 .35em; }
+.reach-head .sub { margin: 0; }
 .reach-map {
   border-radius: var(--r-16);
   overflow: hidden;
@@ -317,13 +326,17 @@ section { padding: 70px 0; position: relative; scroll-margin-top: 80px; }
 
 @media (max-width: 900px) {
   .reach-grid {
-    display: flex; flex-direction: column-reverse;  /* heading + channels first, map after */
-    gap: 24px;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "head"
+      "map"
+      "channels";
+    gap: 22px;
   }
+  .reach-head { text-align: center; }
   .reach-map { min-height: 300px; }
   .reach-map iframe { min-height: 300px; }
-  .reach-channels { padding: 28px 22px; text-align: center; }
-  .reach-channels .channels { text-align: left; }
+  .reach-channels { padding: 28px 22px; }
   .channels { grid-template-columns: 1fr; }
 }
 @media (max-width: 540px) {
@@ -721,6 +734,13 @@ section { padding: 70px 0; position: relative; scroll-margin-top: 80px; }
   <div class="container">
     <div class="reach-grid">
 
+      <!-- Head -->
+      <div class="reach-head" data-reveal>
+        <span class="eyebrow">Reach Us</span>
+        <h2 class="h-section">Pick a channel.</h2>
+        <p class="sub">All routes lead to the same warm welcome.</p>
+      </div>
+
       <!-- Map -->
       <div class="reach-map" data-reveal>
         <iframe
@@ -737,10 +757,6 @@ section { padding: 70px 0; position: relative; scroll-margin-top: 80px; }
 
       <!-- Channels -->
       <div class="reach-channels" data-reveal data-reveal-delay="1">
-        <span class="eyebrow">Reach Us</span>
-        <h2 class="h-section">Pick a channel.</h2>
-        <p class="sub">All routes lead to the same warm welcome.</p>
-
         <div class="channels">
           <a class="channel" href="tel:+6562502280">
             <span class="ic"><i class="fas fa-phone"></i></span>

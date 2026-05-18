@@ -51,3 +51,4 @@ about/*.pdf
 
 # Local setup helper — not for the deployed site
 setup-repo.command
+push.command

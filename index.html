@@ -543,9 +543,17 @@ section { padding: 70px 0; position: relative; }
 .about-inner {
   display: grid;
   grid-template-columns: 1.05fr 1fr;
-  gap: 60px;
+  grid-template-areas:
+    "visual head"
+    "visual content";
+  column-gap: 60px;
+  row-gap: 24px;
   align-items: center;
 }
+.about-head    { grid-area: head; }
+.about-visual  { grid-area: visual; }
+.about-content { grid-area: content; }
+.about-head .h-section { margin: 0; }
 .about-visual {
   position: relative;
   aspect-ratio: 4/5;
@@ -898,9 +906,18 @@ section { padding: 70px 0; position: relative; }
 .wlf-inner {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 60px;
+  grid-template-areas:
+    "visual head"
+    "visual schedule";
+  column-gap: 60px;
+  row-gap: 24px;
   align-items: center;
 }
+.wlf-head     { grid-area: head; }
+.wlf-visual   { grid-area: visual; }
+.wlf-schedule { grid-area: schedule; }
+.wlf-head .h-section { margin: 0 0 .35em; }
+.wlf-head .italic-lead { margin: 0; }
 .wlf-visual {
   position: relative;
   border-radius: var(--r-16);
@@ -2378,40 +2395,36 @@ body.ribbon-active .scroll-progress { top: 36px; }
   .hero          { padding: 64px 0 32px; min-height: auto; display: block; }
   .hero-inner    { grid-template-columns: 1fr; gap: 24px; }
   .about-inner   {
-    display: flex; flex-direction: column-reverse;  /* heading + body first, image after */
-    gap: 28px;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "head"
+      "visual"
+      "content";
+    gap: 22px;
   }
   .ratha-inner   { grid-template-columns: 1fr; gap: 40px; }
   .wlf-inner     {
-    display: flex; flex-direction: column-reverse;  /* heading + schedule first, image after */
-    gap: 28px;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "head"
+      "visual"
+      "schedule";
+    gap: 22px;
   }
-  /* Center-align section heading blocks on mobile for consistency */
-  .about-content,
-  .wlf-schedule {
+  /* Center-align headings on mobile; keep body content left-aligned for readability */
+  .about-head,
+  .wlf-head {
     text-align: center;
   }
-  .about-content .read-more-toggle,
-  .about-content .btn,
-  .wlf-schedule .meta,
-  .wlf-schedule .schedule-list {
+  .about-content,
+  .wlf-schedule {
     text-align: left;
   }
-  .about-content .read-more-toggle,
-  .about-content > .btn {
-    display: inline-flex;
-  }
-  /* Trim hero: drop the 3 stat chips + slim down the Darśana card so the video breathes */
+  /* Trim hero: drop chips + hide Darśana panel on mobile so the video has room to breathe */
   .hero-meta { display: none; }
-  .darshan-card {
-    padding: 18px 18px 16px;
-    margin-top: 14px;
-  }
-  .darshan-card h3 { font-size: 17px; margin-bottom: 10px; }
-  .darshan-card .schedule-row {
-    padding: 8px 0;
-    font-size: 13px;
-  }
+  .darshan-card { display: none; }
+  .hero { min-height: 70vh; padding: 80px 0 60px; }
+  .hero-lede { margin-bottom: 0; }
   .seva-grid     { grid-template-columns: 1fr; }
   .live-grid     { grid-template-columns: 1fr; }
   .footer-grid   { grid-template-columns: 1fr 1fr; }
@@ -2565,6 +2578,10 @@ body.ribbon-active .scroll-progress { top: 36px; }
      ============================================ -->
 <section class="about" id="about">
   <div class="container about-inner">
+    <div class="about-head" data-reveal>
+      <span class="eyebrow">About <span class="dot">·</span> Our Story</span>
+      <h2 class="h-section">A home for <em>kīrtana</em>, kindness, and Kṛṣṇa consciousness.</h2>
+    </div>
     <div class="about-visual framed framed-outer" data-reveal>
       <span class="about-visual-frame-outer" aria-hidden="true"></span>
       <img src="images/deities-radha-krishna.webp" alt="Śrī Śrī Rādhā Kṛṣṇa deities decorated in flower garlands at Sri Krishna Mandir Singapore" />
@@ -2574,8 +2591,6 @@ body.ribbon-active .scroll-progress { top: 36px; }
       </div>
     </div>
     <div class="about-content" data-reveal data-reveal-delay="1">
-      <span class="eyebrow">About <span class="dot">·</span> Our Story</span>
-      <h2 class="h-section">A home for <em>kīrtana</em>, kindness, and Kṛṣṇa consciousness.</h2>
       <p>Rooted in the Bhakti tradition of Śrīla Prabhupāda, the International Sri Krishna Mandir (ISKM) Singapore has grown from a humble storefront gathering into a vibrant sanctuary at the heart of Geylang — a place where devotees, seekers, and the simply curious find shelter together.</p>
       <p>Whether you've chanted your whole life or you're just dropping by between meetings, you belong here.</p>
 
@@ -2785,16 +2800,17 @@ body.ribbon-active .scroll-progress { top: 36px; }
      ============================================ -->
 <section class="wlf" id="wlf">
   <div class="container wlf-inner">
+    <div class="wlf-head" data-reveal>
+      <span class="eyebrow">Our Weekly Heartbeat</span>
+      <h2 class="h-section">Weekend Love Feast</h2>
+      <p class="italic-lead">Every Saturday &amp; Sunday — free <em>bhajan</em>, Gītā class, <em>kīrtana</em> and a generous <em>prasādam</em> feast. No bookings needed; all are welcome.</p>
+    </div>
     <div class="wlf-visual" data-reveal>
       <img src="images/blessed-prasadam.webp" alt="Plates of blessed prasadam ready to be served at the Weekend Love Feast" />
       <span class="wlf-badge">Every Sat &amp; Sun</span>
       <div class="wlf-quote-overlay">"Come hungry. Leave nourished — in every way."</div>
     </div>
     <div class="wlf-schedule" data-reveal data-reveal-delay="1">
-      <span class="eyebrow">Our Weekly Heartbeat</span>
-      <h2 class="h-section">Weekend Love Feast</h2>
-      <p class="italic-lead" style="margin-bottom:24px;">Every Saturday &amp; Sunday — free <em>bhajan</em>, Gītā class, <em>kīrtana</em> and a generous <em>prasādam</em> feast. No bookings needed; all are welcome.</p>
-
       <div class="schedule-list">
         <div class="schedule-row"><span class="name">Hare Kṛṣṇa Bhajan</span><span class="time">5:00 – 5:30 PM</span></div>
         <div class="schedule-row"><span class="name">Bhagavad-Gītā Class</span><span class="time">5:30 – 6:30 PM</span></div>
