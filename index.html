@@ -2420,11 +2420,27 @@ body.ribbon-active .scroll-progress { top: 36px; }
   .wlf-schedule {
     text-align: left;
   }
-  /* Trim hero: drop chips + hide Darśana panel on mobile so the video has room to breathe */
+  /* Hero on mobile: keep chips hidden, compact the Darśana panel (smaller text, same data) */
   .hero-meta { display: none; }
-  .darshan-card { display: none; }
-  .hero { min-height: 70vh; padding: 80px 0 60px; }
-  .hero-lede { margin-bottom: 0; }
+  .darshan-card {
+    padding: 16px 16px 14px;
+    margin-top: 14px;
+    border-radius: var(--r-12);
+  }
+  .darshan-card .darshan-head { margin-bottom: 8px; }
+  .darshan-card .darshan-head .label { font-size: 10px; letter-spacing: 1.5px; }
+  .darshan-card .darshan-head .date { font-size: 12px; }
+  .darshan-card h3 {
+    font-size: 16px;
+    margin: 0 0 8px;
+    line-height: 1.25;
+  }
+  .darshan-card .schedule-row {
+    padding: 6px 0;
+    font-size: 12.5px;
+  }
+  .darshan-card .schedule-row .name { font-size: 12.5px; }
+  .darshan-card .schedule-row .time { font-size: 12.5px; font-weight: 600; }
   .seva-grid     { grid-template-columns: 1fr; }
   .live-grid     { grid-template-columns: 1fr; }
   .footer-grid   { grid-template-columns: 1fr 1fr; }
@@ -2517,7 +2533,7 @@ body.ribbon-active .scroll-progress { top: 36px; }
 <section class="hero" id="hero">
   <a id="main-content" tabindex="-1" aria-hidden="true"></a>
   <div class="hero-bg">
-    <video autoplay muted loop playsinline poster="images/hero-temple.webp">
+    <video autoplay muted loop playsinline preload="auto">
       <source src="images/hero-ratha-yatra.mp4" type="video/mp4" />
     </video>
   </div>
