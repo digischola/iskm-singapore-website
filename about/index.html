@@ -1,0 +1,2705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About · Sri Krishna Mandir Singapore (ISKM)</title>
+<meta name="description" content="About ISKM Singapore — our founder Śrīla Prabhupāda, our mission &amp; vision, worldwide centers, and media kit." />
+
+<!-- Open Graph -->
+<meta property="og:title" content="About · Sri Krishna Mandir Singapore (ISKM)" />
+<meta property="og:description" content="About ISKM Singapore — our founder, mission, worldwide centers and media kit." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_SG" />
+
+<link rel="icon" href="images/logo.webp" />
+
+<!-- Brand fonts (per ISKM Brand Guidelines §4): Playfair Display + Source Sans 3 -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+<!-- Font Awesome 6.5.1 per §8 -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+<style>
+/* ====================================================================
+   ABOUT US PAGE — inherits the home page design system
+   Brand tokens per ISKM Brand Guidelines v1.0
+   ==================================================================== */
+
+:root {
+  /* §3.1 Primary brand */
+  --navy:        #1e3a6e;
+  --navy-2:      #2d4a7c;
+  --navy-deep:   #162d58;
+  --gold:        #f4c96b;
+  --gold-light:  #f5d78e;
+  --gold-dark:   #c79a3a;  /* legible gold for text on cream/light backgrounds */
+  --pink:        #f8a4c0;
+  --pink-light:  #ffb6c1;
+  --pink-hover:  #f590b3;
+
+  /* §3.2 Surface & neutrals */
+  --cream:       #fdf5ed;
+  --cream-warm:  #f9efe2;
+  --white:       #ffffff;
+  --text-dark:   #333333;
+  --text-muted:  #666666;
+  --text-light:  #999999;
+  --border:      #e5ded5;
+  --border-2:    #e0d8cf;
+  --border-3:    #eee8df;
+
+  /* §3.3 Status */
+  --green:       #4caf50;
+  --red:         #d32f2f;
+
+  /* §5 Radius */
+  --r-6:   6px;
+  --r-8:   8px;
+  --r-10:  10px;
+  --r-12:  12px;
+  --r-16:  16px;
+  --r-pill: 999px;
+
+  /* §5 Shadows */
+  --sh-subtle: 0 1px 4px rgba(0,0,0,.04);
+  --sh-hover:  0 4px 24px rgba(0,0,0,.06);
+  --sh-strong: 0 8px 32px rgba(30,58,110,.18);
+
+  /* §9 Motion */
+  --t-ui:  .2s ease-out;
+  --t-cta: .3s ease-out;
+
+  --container: 1200px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background: var(--cream);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Typography ---------- */
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--navy);
+  margin: 0 0 .4em;
+}
+.h-hero       { font-size: clamp(2.2rem, 4.6vw, 3.4rem); }
+.h-section    { font-size: clamp(1.8rem, 3.5vw, 2.4rem); }
+.h-card       { font-size: 22px; font-weight: 600; }
+.eyebrow {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--navy);
+  display: inline-block;
+  margin-bottom: 14px;
+}
+.eyebrow .dot { color: var(--gold); margin: 0 8px; }
+.italic-lead {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.18rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* ---------- Layout ---------- */
+.container { max-width: var(--container); margin: 0 auto; padding: 0 32px; }
+section { padding: 70px 0; position: relative; scroll-margin-top: 80px; }
+@media (max-width: 720px) {
+  .container { padding: 0 20px; }
+  section { padding: 50px 0; }
+}
+
+/* ---------- Buttons (§6.1) ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: .3px;
+  padding: 13px 24px;
+  border-radius: var(--r-8);
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background var(--t-cta), color var(--t-cta), border-color var(--t-cta);
+  white-space: nowrap;
+}
+.btn-primary { background: var(--pink); color: var(--navy); }
+.btn-primary:hover { background: var(--pink-hover); }
+.btn-secondary { background: var(--cream); color: var(--navy); border-color: var(--border); }
+.btn-secondary:hover { background: var(--cream-warm); }
+
+/* ---------- Skip link ---------- */
+.skip-link {
+  position: absolute;
+  left: -9999px; top: 0;
+  background: var(--navy);
+  color: var(--white);
+  padding: 12px 18px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  border-radius: var(--r-8);
+  z-index: 9999;
+}
+.skip-link:focus { left: 16px; top: 16px; }
+
+/* ---------- Scroll progress ---------- */
+.scroll-progress {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  z-index: 100;
+  pointer-events: none;
+}
+.scroll-progress::before {
+  content: "";
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 100%);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .15s linear;
+}
+.scroll-progress.has-progress::before { transform: scaleX(var(--scroll, 0)); }
+
+/* ====================================================================
+   HEADER (same as home page)
+   ==================================================================== */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 90;
+  padding: 14px 0;
+  transition: background var(--t-cta), padding var(--t-cta), box-shadow var(--t-cta);
+  background: rgba(253,245,237,.94);
+  backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 1px 0 rgba(30,58,110,.08);
+}
+.header.scrolled { padding: 10px 0; }
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 28px;
+}
+.brand {
+  display: flex; align-items: center; gap: 12px;
+  text-decoration: none; color: inherit;
+}
+.brand img {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gold);
+  flex-shrink: 0;
+}
+.brand-text { line-height: 1.1; }
+.brand-name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--navy);
+  display: block;
+}
+.brand-tag {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.nav { display: flex; align-items: center; gap: 30px; }
+.nav a {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+  text-decoration: none;
+  position: relative;
+  padding: 4px 0;
+  transition: color var(--t-ui);
+}
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: -3px;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--t-cta);
+}
+.nav a:hover::after { transform: scaleX(1); }
+.nav a.active { color: var(--navy); }
+.nav a.active::after { transform: scaleX(1); }
+
+.header-cta { display: flex; align-items: center; gap: 12px; }
+.icon-btn {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 1px solid var(--border);
+  color: var(--navy);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  transition: background var(--t-ui);
+  text-decoration: none;
+}
+.icon-btn:hover { background: var(--cream-warm); }
+.hamburger {
+  display: flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 1px solid var(--border);
+  color: var(--navy);
+  cursor: pointer;
+}
+
+/* ====================================================================
+   HERO — compact for sub-pages
+   ==================================================================== */
+.about-hero {
+  position: relative;
+  padding: 140px 0 60px;
+  background:
+    radial-gradient(ellipse 80% 60% at 30% 30%, rgba(244,201,107,.06) 0%, transparent 60%),
+    linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 60%, var(--navy-2) 100%);
+  color: var(--white);
+  text-align: center;
+  overflow: hidden;
+}
+.about-hero::before {
+  /* Static mandala backdrop */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='50%25' r='50%25'%3E%3Cstop offset='0%25' stop-color='%23f4c96b' stop-opacity='0.10'/%3E%3Cstop offset='100%25' stop-color='%23f4c96b' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='400' cy='400' r='380' fill='url(%23g)'/%3E%3Cg fill='none' stroke='%23f4c96b' stroke-width='0.6' opacity='0.20'%3E%3Ccircle cx='400' cy='400' r='150'/%3E%3Ccircle cx='400' cy='400' r='220'/%3E%3Ccircle cx='400' cy='400' r='290'/%3E%3Ccircle cx='400' cy='400' r='360'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 75% auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+.about-hero-inner { position: relative; z-index: 2; max-width: 760px; margin: 0 auto; }
+.about-hero .eyebrow { color: var(--gold-light); }
+.about-hero h1 {
+  color: var(--white);
+  margin: 12px 0 8px;
+}
+.about-hero h1 em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold-light);
+  font-size: .55em;
+  margin-top: .25em;
+}
+.about-hero .lede {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: rgba(255,255,255,.85);
+  margin: 0;
+  line-height: 1.6;
+}
+.about-hero .sanskrit {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 15px;
+  color: var(--gold);
+  margin: 0 0 8px;
+  letter-spacing: .5px;
+}
+
+/* ====================================================================
+   4-TILE BENTO GRID
+   ==================================================================== */
+.tiles {
+  background: var(--cream);
+  padding: 70px 0 90px;
+}
+.tiles-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+.tile {
+  position: relative;
+  display: block;
+  border-radius: var(--r-16);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  text-decoration: none;
+  color: var(--white);
+  background: var(--navy-deep);
+  box-shadow: var(--sh-subtle);
+  transition: transform var(--t-cta), box-shadow var(--t-cta);
+  border: 1.5px solid transparent;
+}
+.tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(22,45,88,.20), 0 0 0 1px rgba(244,201,107,.3);
+  border-color: rgba(244,201,107,.45);
+}
+.tile-img {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+}
+.tile-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .7s var(--t-cta);
+}
+.tile:hover .tile-img img { transform: scale(1.05); }
+.tile::after {
+  /* Navy gradient overlay per §7 */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(22,45,88,.10) 0%, rgba(22,45,88,.55) 55%, rgba(7,20,66,.94) 100%);
+  z-index: 1;
+}
+.tile.deep::after {
+  background: linear-gradient(180deg, rgba(22,45,88,.30) 0%, rgba(22,45,88,.65) 50%, rgba(7,20,66,.95) 100%);
+}
+.tile-num {
+  position: absolute;
+  top: 22px;
+  left: 24px;
+  z-index: 3;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gold-light);
+  letter-spacing: 1px;
+}
+.tile-body {
+  position: absolute;
+  inset: auto 0 0 0;
+  z-index: 3;
+  padding: 28px 30px 30px;
+}
+.tile-eyebrow {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  display: inline-block;
+  margin-bottom: 10px;
+}
+.tile h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: var(--white);
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  margin: 0 0 8px;
+  line-height: 1.2;
+  text-shadow: 0 1px 6px rgba(0,0,0,.35);
+}
+.tile h2 em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  font-size: .65em;
+  color: var(--gold-light);
+  margin-top: 4px;
+}
+.tile p {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14.5px;
+  color: rgba(255,255,255,.85);
+  margin: 0 0 14px;
+  max-width: 480px;
+  text-shadow: 0 1px 4px rgba(0,0,0,.35);
+}
+.tile .cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: var(--white);
+  border-bottom: 1px solid rgba(244,201,107,.4);
+  padding-bottom: 4px;
+  transition: gap var(--t-cta), color var(--t-cta);
+}
+.tile:hover .cta { gap: 12px; color: var(--gold-light); border-bottom-color: var(--gold-light); }
+.tile .cta i { font-size: 10px; }
+
+@media (max-width: 900px) {
+  .tiles-grid { grid-template-columns: 1fr; gap: 18px; }
+  .tile { aspect-ratio: 16/10; }
+  .tile-body { padding: 22px 22px 24px; }
+  .tile p { font-size: 13.5px; }
+}
+
+/* ====================================================================
+   FOUNDER SECTION — Vertical timeline
+   ==================================================================== */
+.founder { background: var(--cream); padding: 80px 0; }
+.section-head { text-align: center; max-width: 720px; margin: 0 auto 60px; }
+.section-head h2 { font-size: clamp(2rem, 4vw, 2.8rem); }
+.section-head .sanskrit {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 16px;
+  color: var(--gold-dark);
+  margin: 0 0 8px;
+}
+.timeline {
+  max-width: 940px;
+  margin: 0 auto;
+  position: relative;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 30px;
+  bottom: 30px;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, rgba(244,201,107,.5) 8%, rgba(244,201,107,.5) 92%, transparent);
+  transform: translateX(-50%);
+}
+.tl-row {
+  display: grid;
+  grid-template-columns: 1fr 60px 1fr;
+  gap: 0;
+  align-items: center;
+  margin-bottom: 60px;
+  position: relative;
+}
+.tl-row:last-child { margin-bottom: 0; }
+.tl-year {
+  grid-column: 2;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tl-year-dot {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 4px solid var(--cream);
+  box-shadow: 0 0 0 1px rgba(244,201,107,.45);
+}
+.tl-content {
+  display: flex;
+  flex-direction: column;
+}
+.tl-content.left { grid-column: 1; text-align: right; padding-right: 30px; }
+.tl-content.right { grid-column: 3; text-align: left; padding-left: 30px; }
+.tl-content .year {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--gold-dark);
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+.tl-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--navy);
+  margin: 0 0 10px;
+  line-height: 1.2;
+}
+.tl-content p {
+  font-size: 14.5px;
+  color: var(--text-dark);
+  margin: 0;
+  line-height: 1.65;
+}
+.tl-content em { color: var(--gold-dark); font-style: italic; }
+.tl-image {
+  border-radius: var(--r-12);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  box-shadow: var(--sh-subtle);
+  transition: transform var(--t-cta);
+}
+.tl-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tl-image:hover { transform: translateY(-3px); box-shadow: var(--sh-hover); }
+.tl-content.left.image { padding-right: 30px; }
+.tl-content.right.image { padding-left: 30px; }
+
+@media (max-width: 768px) {
+  /* Single column mobile timeline: image first, text below, no zig-zag */
+  .timeline::before { display: none; }
+  .tl-row {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "image"
+      "text";
+    gap: 14px;
+    margin-bottom: 36px;
+  }
+  .tl-year { display: none; }
+  .tl-image {
+    grid-area: image;
+    grid-column: 1;
+    aspect-ratio: 16/9;
+    margin: 0;
+  }
+  .tl-content.left, .tl-content.right {
+    grid-area: text;
+    grid-column: 1;
+    text-align: left;
+    padding: 0;
+  }
+  .tl-content.left.image, .tl-content.right.image { display: none; }
+  .tl-content h3 { font-size: 19px; }
+  .tl-content p { font-size: 14.5px; }
+  .tl-content .year { font-size: 12px; margin-bottom: 4px; }
+}
+
+/* Focal-point helpers for individual portrait images so faces don't crop out */
+.tl-image img.fp-top    { object-position: center 12%; }
+.tl-image img.fp-face   { object-position: center 22%; }
+.tl-image img.fp-center { object-position: center center; }
+
+/* ====================================================================
+   STICKY TAB BAR (4 sections — one at a time)
+   ==================================================================== */
+.about-tabs {
+  position: sticky;
+  top: 60px;
+  z-index: 50;
+  background: rgba(253,245,237,.94);
+  backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+  margin-bottom: 0;
+}
+.about-tabs-inner {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.about-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: var(--r-pill);
+  background: transparent;
+  border: 1.5px solid var(--border);
+  color: var(--text-muted);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  cursor: pointer;
+  transition: background var(--t-ui), color var(--t-ui), border-color var(--t-ui);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.about-tab i { font-size: 12px; color: var(--gold-dark); transition: color var(--t-ui); }
+.about-tab:hover { color: var(--navy); border-color: var(--gold); }
+.about-tab.active {
+  background: var(--navy);
+  color: var(--white);
+  border-color: var(--navy);
+  box-shadow: 0 4px 14px rgba(30,58,110,.25);
+}
+.about-tab.active i { color: var(--gold-light); }
+@media (max-width: 720px) {
+  .about-tabs { padding: 10px 0; top: 52px; }
+  .about-tabs-inner { gap: 4px; padding: 0 8px; overflow-x: auto; flex-wrap: nowrap; justify-content: flex-start; scrollbar-width: none; }
+  .about-tabs-inner::-webkit-scrollbar { display: none; }
+  .about-tab { padding: 8px 16px; font-size: 12px; flex-shrink: 0; }
+}
+
+/* Tab panels — only the active one is visible */
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.tab-panel section { padding-top: 56px; }
+@media (max-width: 720px) { .tab-panel section { padding-top: 40px; } }
+
+/* Founder resources grid */
+.founder-resources {
+  max-width: 1000px;
+  margin: 60px auto 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.res-card {
+  background: var(--white);
+  border: 1px solid var(--border-3);
+  border-radius: var(--r-12);
+  padding: 22px 20px;
+  text-decoration: none;
+  color: var(--text-dark);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--t-cta), box-shadow var(--t-cta), border-color var(--t-cta);
+  box-shadow: var(--sh-subtle);
+  position: relative;
+}
+.res-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.08), 0 0 0 1px rgba(244,201,107,.3);
+  border-color: rgba(244,201,107,.4);
+}
+.res-card .icon {
+  width: 42px; height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  color: var(--navy);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+.res-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0 0 6px;
+  line-height: 1.2;
+}
+.res-card p {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin: 0 0 12px;
+  line-height: 1.5;
+  flex: 1;
+}
+.res-card .arrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--navy);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap var(--t-cta);
+}
+.res-card:hover .arrow { gap: 10px; color: var(--gold); }
+
+@media (max-width: 900px) { .founder-resources { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 540px) { .founder-resources { grid-template-columns: 1fr; } }
+
+/* ====================================================================
+   MISSION & VISION SECTION
+   ==================================================================== */
+.mission { background: var(--cream-warm); padding: 80px 0; }
+.mission-story {
+  max-width: 820px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+.mission-story p {
+  font-size: 16px;
+  color: var(--text-dark);
+  line-height: 1.75;
+  margin: 0 0 1em;
+}
+.mission-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.mc {
+  background: var(--white);
+  border: 1px solid var(--border-3);
+  border-radius: var(--r-16);
+  padding: 34px 32px;
+  transition: transform var(--t-cta), box-shadow var(--t-cta), border-color var(--t-cta);
+  box-shadow: var(--sh-subtle);
+  position: relative;
+  overflow: hidden;
+}
+.mc:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+  border-color: rgba(244,201,107,.4);
+}
+.mc-num {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 13px;
+  color: var(--gold-dark);
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+  display: block;
+}
+.mc h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--navy);
+  margin: 0 0 14px;
+  line-height: 1.25;
+}
+.mc p {
+  font-size: 14px;
+  color: var(--text-dark);
+  line-height: 1.65;
+  margin: 0 0 14px;
+}
+.mc ul {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.mc ul li {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--navy);
+  background: rgba(244,201,107,.18);
+  padding: 5px 11px;
+  border-radius: var(--r-pill);
+}
+@media (max-width: 800px) { .mission-cards { grid-template-columns: 1fr; } }
+
+/* ====================================================================
+   WORLDWIDE CENTERS SECTION + INTERACTIVE GLOBE
+   ==================================================================== */
+.worldwide {
+  background:
+    radial-gradient(ellipse at 50% 50%,
+      #1e3a6e 0%, #162d58 35%, #0f1f3a 65%, #07112a 100%);
+  color: var(--white);
+  padding: 80px 0 100px;
+  position: relative;
+  overflow: hidden;
+}
+.worldwide::before {
+  /* Faint starfield */
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(rgba(244,201,107,.55) 1px, transparent 1px),
+    radial-gradient(rgba(253,245,237,.35) 1px, transparent 1.5px),
+    radial-gradient(rgba(248,164,192,.30) 1px, transparent 1px);
+  background-size: 260px 260px, 180px 180px, 340px 340px;
+  background-position: 30px 70px, 110px 40px, 200px 200px;
+  opacity: .55;
+}
+.worldwide .container { position: relative; z-index: 1; }
+.worldwide .section-head h2 { color: var(--white); }
+.worldwide .section-head .sanskrit { color: var(--gold-light); }
+.worldwide .section-head p { color: rgba(255,255,255,.78); }
+.worldwide .eyebrow { color: var(--gold-light); }
+/* Overlay hint — fades after first interaction */
+.globe-hint-overlay {
+  position: absolute;
+  left: 50%;
+  top: 22px;
+  transform: translateX(-50%);
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 18px;
+  border-radius: var(--r-pill);
+  background: rgba(15,31,58,.35);
+  border: 1px solid rgba(244,201,107,.22);
+  backdrop-filter: blur(6px);
+  color: rgba(253,245,237,.85);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .6s ease;
+  animation: hintPulse 2.4s ease-in-out infinite;
+}
+.globe-hint-overlay.show { opacity: 1; }
+.globe-hint-overlay.fade { opacity: 0; }
+.globe-hint-overlay i { color: var(--gold-light); font-size: 13px; }
+@keyframes hintPulse {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50%      { transform: translateX(-50%) translateY(3px); }
+}
+
+/* Globe stage */
+.globe-wrap {
+  position: relative;
+  max-width: 1080px;
+  margin: 0 auto;
+  height: 620px;
+  border-radius: var(--r-16);
+  overflow: hidden;
+  isolation: isolate;
+}
+@media (max-width: 900px) { .globe-wrap { height: 500px; } }
+@media (max-width: 720px) { .globe-wrap { height: 420px; border-radius: var(--r-12); } }
+@media (max-width: 480px) { .globe-wrap { height: 380px; } }
+.globe-wrap::before {
+  /* Soft outer halo */
+  content: "";
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(130%, 1200px); height: min(130%, 1200px);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle,
+      rgba(244,201,107,.06) 0%,
+      rgba(244,201,107,.08) 38%,
+      rgba(244,201,107,.04) 52%,
+      rgba(244,201,107,0) 70%);
+  filter: blur(40px);
+}
+.globe-wrap::after {
+  /* Inner core glow */
+  content: "";
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: 70%; height: 70%;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  background:
+    radial-gradient(circle at 50% 50%,
+      rgba(244,201,107,.06) 0%,
+      rgba(244,201,107,0) 55%);
+  mix-blend-mode: screen;
+}
+#globe-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+}
+#globe-stage canvas {
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+#globe-stage canvas:active { cursor: grabbing; }
+.globe-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-light);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 1;
+  transition: opacity .5s ease;
+  pointer-events: none;
+}
+.globe-loading.hidden { opacity: 0; }
+
+/* Info card (popup near marker) */
+.globe-card {
+  position: absolute;
+  z-index: 40;
+  pointer-events: auto;
+  width: 320px;
+  background: var(--cream);
+  color: var(--text-dark);
+  border-radius: var(--r-12);
+  box-shadow: 0 20px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(30,58,110,.15);
+  overflow: hidden;
+  opacity: 0;
+  transform: translate(-50%, -100%) scale(.94);
+  transition: opacity .2s ease, transform .25s cubic-bezier(.2,.9,.3,1.1);
+  display: none;
+}
+.globe-card.open { opacity: 1; transform: translate(-50%, -100%) scale(1); display: block; }
+.globe-card .ribbon {
+  height: 4px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+}
+.globe-card.hq .ribbon {
+  background: linear-gradient(90deg, var(--pink), var(--pink-light));
+}
+.gc-body { padding: 18px 20px 20px; position: relative; }
+.gc-row { display: flex; align-items: center; gap: 12px; }
+.gc-flag {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: var(--cream-warm);
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,.08);
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  line-height: 1;
+  flex: none;
+}
+.gc-country {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--navy-2);
+}
+.gc-city {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: var(--navy);
+  line-height: 1.1;
+  margin: 2px 0 0;
+}
+.gc-hq-pill {
+  display: inline-block;
+  margin-top: 10px;
+  background: var(--pink);
+  color: var(--navy);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  border-radius: var(--r-pill);
+}
+.gc-role {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 13px;
+  color: var(--navy-2);
+  font-weight: 600;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.gc-desc {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 13.5px;
+  color: var(--text-dark);
+  line-height: 1.55;
+  margin-top: 6px;
+}
+/* Single-center: address line + contact pills */
+.gc-address {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border-2);
+}
+.gc-address i { color: var(--gold); font-size: 10px; margin-right: 6px; }
+.gc-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+/* Multi-center: stackable sub-cards (USA, India, Malaysia) */
+.gc-subs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border-2);
+  max-height: 320px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(244,201,107,.5) transparent;
+}
+.gc-subs::-webkit-scrollbar { width: 6px; }
+.gc-subs::-webkit-scrollbar-thumb { background: rgba(244,201,107,.45); border-radius: 999px; }
+.gc-sub {
+  background: var(--cream-warm);
+  border-radius: var(--r-8);
+  padding: 10px 12px;
+}
+.gc-sub-name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--navy);
+  margin: 0 0 4px;
+  line-height: 1.2;
+}
+.gc-sub-addr {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin: 0 0 8px;
+  line-height: 1.45;
+}
+.gc-sub-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.gc-sub-contacts .gc-contact {
+  font-size: 9.5px;
+  padding: 3px 8px;
+  letter-spacing: .04em;
+}
+.gc-sub-contacts .gc-contact i { font-size: 9px; }
+.gc-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--navy);
+  background: var(--cream-warm);
+  border: 1px solid var(--border);
+  padding: 5px 10px;
+  border-radius: var(--r-pill);
+  text-decoration: none;
+  transition: background var(--t-ui), color var(--t-ui), border-color var(--t-ui);
+}
+.gc-contact i { font-size: 10px; color: var(--gold-dark, #c79a3a); }
+.gc-contact:hover {
+  background: var(--gold-light);
+  border-color: var(--gold);
+  color: var(--navy);
+}
+.gc-contact.fb { color: #1877f2; }
+.gc-contact.fb:hover { background: #e6f0ff; border-color: #1877f2; }
+.gc-contact.ig { color: #c13584; }
+.gc-contact.ig:hover { background: #fce4ec; border-color: #c13584; }
+.gc-contact.web { color: var(--navy); }
+.gc-contact.wa { color: var(--whatsapp, #25D366); }
+.gc-contact.wa:hover { background: #e7faec; border-color: var(--whatsapp, #25D366); }
+.gc-contact.vk { color: #0077ff; }
+.gc-close {
+  position: absolute;
+  top: 10px; right: 10px;
+  width: 26px; height: 26px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  line-height: 1;
+  transition: background var(--t-ui), color var(--t-ui);
+}
+.gc-close:hover { background: var(--border); color: var(--navy); }
+.gc-pointer {
+  position: absolute;
+  left: 50%; bottom: -7px;
+  transform: translateX(-50%) rotate(45deg);
+  width: 14px; height: 14px;
+  background: var(--cream);
+}
+
+/* Hover tooltip */
+.globe-tip {
+  position: absolute;
+  pointer-events: none;
+  z-index: 35;
+  transform: translate(-50%, -160%);
+  background: rgba(15,31,58,.92);
+  color: var(--cream);
+  padding: 6px 12px;
+  border-radius: var(--r-6);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 700;
+  opacity: 0;
+  transition: opacity .15s ease;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(0,0,0,.3);
+  border: 1px solid rgba(244,201,107,.22);
+}
+
+/* Country list — compact, below the globe */
+.country-list-head {
+  text-align: center;
+  margin: 50px auto 22px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+.country-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.country {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(244,201,107,.18);
+  border-radius: var(--r-10);
+  padding: 16px 16px 14px;
+  transition: transform var(--t-cta), background var(--t-cta), border-color var(--t-cta);
+}
+.country:hover {
+  transform: translateY(-2px);
+  background: rgba(244,201,107,.07);
+  border-color: rgba(244,201,107,.45);
+}
+.country .flag {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+.country h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  color: var(--white);
+  margin: 0 0 8px;
+}
+.country .city {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 13px;
+  color: var(--gold-light);
+  margin: 0 0 6px;
+}
+.country .addr {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: rgba(255,255,255,.72);
+  margin: 0 0 10px;
+}
+.country .meta {
+  display: flex; flex-direction: column; gap: 4px;
+  font-size: 12px;
+  color: rgba(255,255,255,.72);
+}
+.country .meta a {
+  color: var(--gold-light);
+  text-decoration: none;
+}
+.country .meta a:hover { color: var(--white); }
+.country .meta i {
+  color: var(--gold);
+  width: 12px;
+  margin-right: 6px;
+  font-size: 11px;
+}
+.country .more {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(244,201,107,.2);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+@media (max-width: 1000px) { .country-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .country-grid { grid-template-columns: 1fr; } }
+
+/* ====================================================================
+   MEDIA KIT SECTION
+   ==================================================================== */
+.mediakit { background: var(--cream); padding: 80px 0; }
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.media-card {
+  background: var(--white);
+  border: 1px solid var(--border-3);
+  border-radius: var(--r-12);
+  padding: 26px 24px;
+  text-decoration: none;
+  color: var(--text-dark);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--t-cta), box-shadow var(--t-cta), border-color var(--t-cta);
+  box-shadow: var(--sh-subtle);
+  position: relative;
+}
+.media-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.08), 0 0 0 1px rgba(244,201,107,.3);
+  border-color: rgba(244,201,107,.4);
+}
+.media-card .icon {
+  width: 46px; height: 46px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--navy), var(--navy-2));
+  color: var(--gold-light);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+.media-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0 0 8px;
+}
+.media-card p {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0 0 14px;
+  flex: 1;
+  line-height: 1.55;
+}
+.media-card .arrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--navy);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap var(--t-cta), color var(--t-cta);
+}
+.media-card:hover .arrow { gap: 10px; color: var(--gold); }
+@media (max-width: 900px) { .media-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 540px) { .media-grid { grid-template-columns: 1fr; } }
+
+/* Back to top floating */
+.back-top {
+  position: fixed;
+  bottom: 96px;
+  right: 20px;
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--gold-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  box-shadow: 0 8px 24px rgba(22,45,88,.3);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity var(--t-cta), transform var(--t-cta);
+  z-index: 87;
+}
+.back-top.visible {
+  opacity: .95;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.back-top:hover { background: var(--navy-2); }
+@media (min-width: 720px) { .back-top { bottom: 28px; right: 28px; } }
+
+/* ====================================================================
+   FOOTER (same as home)
+   ==================================================================== */
+.footer {
+  background: var(--navy);
+  color: rgba(255,255,255,.78);
+  padding: 70px 0 30px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 50px;
+}
+.footer-brand { color: var(--white); }
+.footer-brand .brand-name { color: var(--white); }
+.footer-brand .brand-tag  { color: var(--gold); }
+.footer-brand p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-top: 16px;
+}
+.footer h4 {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 18px;
+}
+.footer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.footer ul a {
+  color: rgba(255,255,255,.78);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color var(--t-ui);
+}
+.footer ul a:hover { color: var(--gold-light); }
+.footer-bottom {
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,.1);
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 12px;
+  color: rgba(255,255,255,.55);
+}
+.social { display: flex; gap: 10px; margin-top: 18px; }
+.social a {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.08);
+  display: flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,.8);
+  text-decoration: none;
+  transition: background var(--t-ui), color var(--t-ui);
+}
+.social a:hover { background: var(--gold); color: var(--navy); }
+
+@media (max-width: 1024px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 720px)  { .footer-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+/* ====================================================================
+   MOBILE SUB-NAV
+   ==================================================================== */
+.mobile-subnav {
+  display: none;
+  position: fixed;
+  bottom: 12px; left: 12px; right: 12px;
+  z-index: 88;
+  background: rgba(30,58,110,.96);
+  backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid rgba(244,201,107,.2);
+  border-radius: 20px;
+  padding: 8px;
+  box-shadow: 0 14px 40px rgba(22,45,88,.4);
+}
+.mobile-subnav-inner {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+}
+.subnav-item {
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  padding: 9px 4px;
+  border-radius: 14px;
+  color: rgba(255,255,255,.75);
+  text-decoration: none;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  gap: 3px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.subnav-item i { font-size: 16px; }
+.subnav-item.donate {
+  background: var(--pink);
+  color: var(--navy);
+  transform: translateY(-10px);
+  box-shadow: 0 8px 18px rgba(248,164,192,.45);
+}
+.subnav-item.donate i { font-size: 18px; }
+.subnav-item:not(.donate):hover,
+.subnav-item:not(.donate).active {
+  background: rgba(244,201,107,.12);
+  color: var(--gold-light);
+}
+
+/* ====================================================================
+   MOBILE DRAWER
+   ==================================================================== */
+.drawer-backdrop {
+  position: fixed; inset: 0; z-index: 110;
+  background: rgba(22,45,88,.55);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s var(--t-cta);
+  backdrop-filter: blur(2px);
+}
+.drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+.drawer {
+  position: fixed; top: 0; right: 0; bottom: 0;
+  width: min(320px, 86vw);
+  background: var(--cream);
+  z-index: 120;
+  transform: translateX(100%);
+  transition: transform .35s var(--t-cta);
+  display: flex; flex-direction: column;
+  box-shadow: -10px 0 40px rgba(22,45,88,.18);
+}
+.drawer.open { transform: translateX(0); }
+.drawer-head {
+  padding: 22px 24px 18px;
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+}
+.drawer-head .brand-mini { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.drawer-head img {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gold);
+}
+.drawer-head .brand-mini span {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--navy);
+}
+.drawer-close {
+  width: 36px; height: 36px;
+  border: none; background: transparent;
+  color: var(--navy);
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 18px;
+}
+.drawer-close:hover { background: rgba(30,58,110,.06); }
+.drawer-nav {
+  display: flex; flex-direction: column;
+  padding: 12px;
+  flex: 1;
+}
+.drawer-nav a {
+  padding: 14px 16px;
+  border-radius: var(--r-10);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-dark);
+  text-decoration: none;
+  display: flex; align-items: center; gap: 12px;
+}
+.drawer-nav a i {
+  color: var(--gold);
+  font-size: 14px;
+  width: 18px;
+  text-align: center;
+}
+.drawer-nav a:hover { background: rgba(244,201,107,.10); color: var(--navy); }
+.drawer-nav a.active { background: rgba(244,201,107,.16); color: var(--navy); }
+.drawer-foot {
+  padding: 18px 18px 22px;
+  border-top: 1px solid var(--border);
+  display: flex; flex-direction: column; gap: 10px;
+}
+.drawer-foot .btn-primary { width: 100%; padding: 14px; justify-content: center; }
+.drawer-foot .social-mini {
+  display: flex; justify-content: center; gap: 10px; margin-top: 6px;
+}
+.drawer-foot .social-mini a {
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: rgba(30,58,110,.06);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--navy);
+  text-decoration: none;
+}
+.drawer-foot .social-mini a:hover { background: var(--gold); color: var(--navy); }
+
+/* ---------- Reveal Animation ---------- */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .8s var(--t-cta), transform .8s var(--t-cta);
+}
+[data-reveal].in { opacity: 1; transform: translateY(0); }
+[data-reveal-delay="1"] { transition-delay: .08s; }
+[data-reveal-delay="2"] { transition-delay: .16s; }
+[data-reveal-delay="3"] { transition-delay: .24s; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ====================================================================
+   MOBILE / TABLET RESPONSIVE
+   ==================================================================== */
+@media (max-width: 1024px) {
+  .about-hero { padding: 110px 0 50px; }
+}
+@media (max-width: 720px) {
+  body { padding-bottom: 80px; }
+  .nav { display: none; }
+  .header-cta .btn { display: none; }
+  .mobile-subnav { display: block; }
+  .about-hero { padding: 80px 0 40px; }
+  .header { padding: 8px 0; }
+  .header.scrolled { padding: 6px 0; }
+  .brand img { width: 36px; height: 36px; }
+  .brand-name { font-size: 15px; }
+  .brand-tag { font-size: 9px; letter-spacing: 1.2px; }
+  .icon-btn, .hamburger { width: 36px; height: 36px; }
+}
+</style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============================================
+     HEADER (consistent with home page)
+     ============================================ -->
+<header class="header scrolled" id="siteHeader">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Sri Krishna Mandir Home">
+      <img src="images/logo.webp" alt="Sri Krishna Mandir ISKM Singapore logo" />
+      <div class="brand-text">
+        <span class="brand-name">Sri Krishna Mandir</span>
+        <span class="brand-tag">ISKM Singapore</span>
+      </div>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/about" class="active" aria-current="page">About</a>
+      <a href="/#festivals">Festivals</a>
+      <a href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener">Watch</a>
+      <a href="https://srikrishnamandir.org/learn/blog/">Learn</a>
+      <a href="https://iskm-eshop.kyte.site/" target="_blank" rel="noopener">Shop</a>
+      <a href="https://srikrishnamandir.org/donate-now/">Donate</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a href="https://srikrishnamandir.org/my-account/" class="icon-btn" aria-label="My account">
+        <i class="far fa-user"></i>
+      </a>
+      <a href="https://srikrishnamandir.org/donate-now/" class="btn btn-primary">Donate</a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================
+     HERO
+     ============================================ -->
+<section class="about-hero" id="main-content">
+  <div class="container about-hero-inner">
+    <span class="eyebrow">About <span class="dot">·</span> ISKM Singapore</span>
+    <p class="sanskrit"><em>oṁ ajñāna-timirāndhasya jñānāñjana-śalākayā</em></p>
+    <h1 class="h-hero">
+      Who we are.
+      <em>A sanctuary, a family, a mission.</em>
+    </h1>
+    <p class="lede">
+      A spiritual sanctuary in Singapore — and one branch of a worldwide family carrying the message of Lord Kṛṣṇa as taught by His Divine Grace A. C. Bhaktivedanta Swami Prabhupāda.
+    </p>
+  </div>
+</section>
+
+<!-- ============================================
+     STICKY TAB BAR — switch between 4 sections
+     ============================================ -->
+<div class="about-tabs" role="tablist" aria-label="About sections">
+  <div class="container about-tabs-inner">
+    <button class="about-tab active" data-tab="founder"     role="tab" aria-selected="true"><i class="fas fa-user"></i>Founder-Ācārya</button>
+    <button class="about-tab"        data-tab="mission"     role="tab" aria-selected="false"><i class="fas fa-compass"></i>Mission &amp; Vision</button>
+    <button class="about-tab"        data-tab="worldwide"   role="tab" aria-selected="false"><i class="fas fa-globe"></i>Worldwide</button>
+    <button class="about-tab"        data-tab="media"       role="tab" aria-selected="false"><i class="far fa-newspaper"></i>Media Kit</button>
+  </div>
+</div>
+
+<!-- ============================================
+     TAB PANELS — only one is visible at a time
+     ============================================ -->
+<div class="tab-panel active" data-panel="founder" role="tabpanel">
+
+<!-- ============================================
+     SECTION 1 — FOUNDER-ĀCĀRYA (timeline + resources)
+     ============================================ -->
+<section class="founder" id="founder">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Our Founder-Ācārya</span>
+      <p class="sanskrit">nāmas te sārasvate deve gaura-vāṇī-pracāriṇe</p>
+      <h2>His Divine Grace A. C. Bhaktivedanta Swami Prabhupāda</h2>
+      <p class="italic-lead" style="margin: 0 auto;">Foretold by Lord Kṛṣṇa, Lord Caitanya, and Bhaktivinoda Ṭhākura — the empowered devotee who would carry the Hare Kṛṣṇa <em>mahā-mantra</em> across the world.</p>
+    </div>
+
+    <div class="timeline">
+      <!-- 1896 — Birth, Childhood & Youth -->
+      <div class="tl-row" data-reveal>
+        <div class="tl-content left image">
+          <div class="tl-image"><img src="images/timeline-birth.webp" alt="Birth, childhood and youth of Śrīla Prabhupāda" loading="lazy" class="fp-face" /></div>
+        </div>
+        <div class="tl-year"><span class="tl-year-dot"></span></div>
+        <div class="tl-content right">
+          <div class="year">1896 — 1922</div>
+          <h3>Birth, Childhood &amp; Youth</h3>
+          <p>Born <em>1 September 1896</em> in Calcutta — just one day after Janmāṣṭamī — and named <em>Abhay Charan De</em>. At age five, his father gave him a small cart so he could organize neighborhood Ratha Yātrā processions for Lord Jagannātha. He studied at Scottish Church College and joined Gandhi's Non-cooperation Movement, refusing to accept his diploma.</p>
+        </div>
+      </div>
+
+      <!-- 1922 — Initiation -->
+      <div class="tl-row" data-reveal data-reveal-delay="1">
+        <div class="tl-content left">
+          <div class="year">1922 — 1959</div>
+          <h3>Initiation, Writing &amp; the Sannyāsa Years</h3>
+          <p>Met his spiritual master <em>Śrīla Bhaktisiddhānta Sarasvatī Ṭhākura</em> in Calcutta. At their first meeting, his guru instructed him to broadcast Vedic knowledge in English. Took formal initiation in <em>1933</em>, founded the <em>Back to Godhead</em> magazine in <em>1944</em>, accepted <em>sannyāsa</em> in 1959, and began work on the multi-volume Śrīmad-Bhāgavatam at the historic Rādhā-Dāmodara temple in Vṛndāvana.</p>
+        </div>
+        <div class="tl-year"><span class="tl-year-dot"></span></div>
+        <div class="tl-content right image">
+          <div class="tl-image"><img src="images/timeline-initiation.webp" alt="Initiation, writing and preaching" loading="lazy" class="fp-face" /></div>
+        </div>
+      </div>
+
+      <!-- 1965 — Beyond India -->
+      <div class="tl-row" data-reveal>
+        <div class="tl-content left image">
+          <div class="tl-image"><img src="images/timeline-journey-us.webp" alt="Śrīla Prabhupāda boarding the Jaladuta steamship for the United States" loading="lazy" class="fp-top" /></div>
+        </div>
+        <div class="tl-year"><span class="tl-year-dot"></span></div>
+        <div class="tl-content right">
+          <div class="year">1965 — Journey to the West</div>
+          <h3>Beyond the Borders of India</h3>
+          <p>At age <em>69</em>, with seven dollars and a trunk of his books, he sailed alone from Calcutta to America aboard the cargo ship <em>Jaladuta</em>. He suffered two massive heart attacks at sea but persevered. Thirty-seven days later he arrived in New York — practically penniless, with no followers — to fulfill the instruction of his spiritual master.</p>
+        </div>
+      </div>
+
+      <!-- 1966-1977 — ISKCON -->
+      <div class="tl-row" data-reveal data-reveal-delay="1">
+        <div class="tl-content left">
+          <div class="year">1966 — 1977</div>
+          <h3>Founding ISKCON &amp; Worldwide Mission</h3>
+          <p>In <em>July 1966</em>, in a small storefront on Second Avenue in New York, he founded the <em>International Society for Krishna Consciousness</em>. In eleven short years he circled the globe twelve times, established nearly one hundred āśramas, schools, temples and farm communities, founded the Bhaktivedanta Book Trust, and initiated over five thousand disciples — all while writing through the night.</p>
+        </div>
+        <div class="tl-year"><span class="tl-year-dot"></span></div>
+        <div class="tl-content right image">
+          <div class="tl-image"><img src="images/timeline-preaching.webp" alt="Devotional painting of Śrīla Prabhupāda lecturing with Lord Kṛṣṇa and Arjuna above" loading="lazy" class="fp-top" /></div>
+        </div>
+      </div>
+
+      <!-- Books -->
+      <div class="tl-row" data-reveal>
+        <div class="tl-content left image">
+          <div class="tl-image"><img src="images/timeline-books.webp" alt="The library of Śrīla Prabhupāda's books published by Bhaktivedanta Book Trust" loading="lazy" /></div>
+        </div>
+        <div class="tl-year"><span class="tl-year-dot"></span></div>
+        <div class="tl-content right">
+          <div class="year">A Library for the Soul</div>
+          <h3>Books &amp; Teachings</h3>
+          <p>Over <em>sixty volumes</em> of authoritative translations and commentaries — <em>Bhagavad-gītā As It Is</em>, the <em>Śrīmad-Bhāgavatam</em>, the <em>Caitanya-caritāmṛta</em>, the <em>Nectar of Devotion</em>, and many more. Translated into <em>over 80 languages</em>. The Bhaktivedanta Book Trust, founded in 1972, is now the world's largest publisher of books on Vedic philosophy.</p>
+        </div>
+      </div>
+
+      <!-- Departure & Legacy -->
+      <div class="tl-row" data-reveal data-reveal-delay="1">
+        <div class="tl-content left">
+          <div class="year">14 November 1977 &amp; Beyond</div>
+          <h3>Departure &amp; Eternal Legacy</h3>
+          <p>Śrīla Prabhupāda attained <em>samādhi</em> in Vṛndāvana on 14 November 1977, at age 81. He left behind a complete system: his books, his temples, the holy name, and the <em>ṛtvik</em> system of initiations so any sincere devotee could continue to take shelter of him as <em>dīkṣā-guru</em>. At ISKM we make a humble attempt to restore this original system as he set it in motion.</p>
+        </div>
+        <div class="tl-year"><span class="tl-year-dot"></span></div>
+        <div class="tl-content right image">
+          <div class="tl-image"><img src="images/timeline-writing.webp" alt="Murthi of Śrīla Prabhupāda at his writing desk in the Rādhā-Dāmodara temple" loading="lazy" class="fp-face" /></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Resources / quick links -->
+    <div class="founder-resources">
+      <a href="https://vedabase.io/en/library/" target="_blank" rel="noopener" class="res-card">
+        <div class="icon"><i class="fas fa-book"></i></div>
+        <h4>Books</h4>
+        <p>Bhagavad-gītā, Bhāgavatam, Caitanya-caritāmṛta &amp; 80+ language editions.</p>
+        <span class="arrow">Vedabase <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <a href="https://prabhupadavani.org/" target="_blank" rel="noopener" class="res-card">
+        <div class="icon"><i class="fas fa-microphone-lines"></i></div>
+        <h4>Lectures &amp; Letters</h4>
+        <p>Audio archive of Prabhupāda's lectures, conversations &amp; correspondence.</p>
+        <span class="arrow">Prabhupāda-vāṇī <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <a href="https://open.spotify.com/artist/6dbKrCa9fXf25VkrIFnwsk" target="_blank" rel="noopener" class="res-card">
+        <div class="icon"><i class="fas fa-music"></i></div>
+        <h4>Bhajans &amp; Kīrtans</h4>
+        <p>Stream Prabhupāda's recorded <em>kīrtans</em> &amp; bhajans on Spotify &amp; YouTube.</p>
+        <span class="arrow">Listen <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <a href="https://www.youtube.com/playlist?list=PLhoM6ilN1cuQ44nGS2lZEs0pBH0PR8GBq" target="_blank" rel="noopener" class="res-card">
+        <div class="icon"><i class="fas fa-video"></i></div>
+        <h4>Videos About Him</h4>
+        <p><em>Following Prabhupāda</em> series, biographical films &amp; the Empowered Ācārya.</p>
+        <span class="arrow">Watch <i class="fas fa-arrow-right"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</div><!-- /founder tab-panel -->
+
+<div class="tab-panel" data-panel="mission" role="tabpanel" hidden>
+<!-- ============================================
+     SECTION 2 — MISSION & VISION
+     ============================================ -->
+<section class="mission" id="mission">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Our Mission &amp; Vision</span>
+      <p class="sanskrit">na te viduḥ svārtha-gatiṁ hi viṣṇuṁ</p>
+      <h2>Why ISKM exists.</h2>
+      <p class="italic-lead" style="margin: 0 auto;">A spiritual sanctuary born in Singapore — now a worldwide family carrying Śrīla Prabhupāda's mission of pure Kṛṣṇa consciousness.</p>
+    </div>
+
+    <div class="mission-story" data-reveal>
+      <p>Sri Krishna Mandir (SKM) was registered in Singapore in <em>1997</em>. In <em>2006</em>, we crossed our first border with a four-acre farm in Kota Tinggi, Malaysia. From <em>2011</em>, the footprint expanded rapidly into more than twelve countries.</p>
+      <p>On <em>27 June 2016</em>, the day after Ratha Yātrā in Singapore, leaders from every country we operated in gathered for our first international meeting. There we resolved to rename ourselves <em>International Sri Krishna Mandir</em>. In <em>2021</em>, the word "International" was officially added to the legal name.</p>
+    </div>
+
+    <div class="mission-cards">
+      <div class="mc" data-reveal>
+        <span class="mc-num">Our Mission</span>
+        <h3>Two purposes, one path.</h3>
+        <p>We share the eternal science of pure Kṛṣṇa consciousness with humanity — through <em>saṅkīrtana</em>, scripture, <em>prasādam</em>, festivals and deity worship — while holding faithfully to Śrīla Prabhupāda's original line, especially the <em>ṛtvik</em> system of initiations through which Prabhupāda remains our sole <em>dīkṣā-guru</em>. We aim to be a viable alternative to deviated present-day ISKCON, and to inspire its eventual reform.</p>
+        <ul>
+          <li>Saṅkīrtana</li>
+          <li>Scripture &amp; teachings</li>
+          <li>Prasādam</li>
+          <li>Festivals</li>
+          <li>Deity worship</li>
+          <li>Ṛtvik initiations</li>
+          <li>Original paramparā</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div><!-- /mission tab-panel -->
+
+<div class="tab-panel" data-panel="worldwide" role="tabpanel" hidden>
+<!-- ============================================
+     SECTION 3 — WORLDWIDE CENTERS
+     ============================================ -->
+<section class="worldwide" id="worldwide">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Worldwide Centers</span>
+      <p class="sanskrit">vasudhaiva kuṭumbakam — the world is one family</p>
+      <h2>From Singapore, around the world.</h2>
+      <p class="italic-lead" style="margin: 0 auto;">Nine countries, dozens of devotees, one shared service — under the shelter of Śrīla Prabhupāda.</p>
+    </div>
+
+    <!-- Interactive 3D globe -->
+    <div class="globe-wrap" data-reveal data-reveal-delay="1">
+      <div id="globe-stage"></div>
+      <div class="globe-loading" id="globeLoading">Loading globe…</div>
+      <div class="globe-hint-overlay" id="globeHintOverlay" aria-hidden="true">
+        <i class="fas fa-hand-pointer"></i>
+        <span>Drag to spin · tap a marker for details</span>
+      </div>
+
+      <!-- Info card -->
+      <div class="globe-card" id="globeCard" role="dialog" aria-live="polite">
+        <div class="ribbon"></div>
+        <div class="gc-body">
+          <button class="gc-close" id="gcClose" aria-label="Close">×</button>
+          <div class="gc-row">
+            <div class="gc-flag" id="gcFlag">🇸🇬</div>
+            <div>
+              <div class="gc-country" id="gcCountry">Singapore</div>
+              <div class="gc-city" id="gcCity">Singapore</div>
+            </div>
+          </div>
+          <div id="gcHq"></div>
+          <div class="gc-role" id="gcRole">Global Headquarters</div>
+          <p class="gc-desc" id="gcDesc">The main administrative and spiritual headquarters for the entire worldwide network.</p>
+          <div id="gcContent"></div>
+        </div>
+        <div class="gc-pointer"></div>
+      </div>
+
+      <div class="globe-tip" id="globeTip"></div>
+    </div>
+
+  </div>
+</section>
+
+</div><!-- /worldwide tab-panel -->
+
+<div class="tab-panel" data-panel="media" role="tabpanel" hidden>
+<!-- ============================================
+     SECTION 4 — MEDIA KIT
+     ============================================ -->
+<section class="mediakit" id="media">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Media Kit</span>
+      <h2>Our impact &amp; recognition.</h2>
+      <p class="italic-lead" style="margin: 0 auto;">A glimpse of ISKM's reach, milestones, and the appreciations we have received over the years.</p>
+    </div>
+
+    <div class="media-grid">
+      <a href="https://drive.google.com/drive/folders/1MqxfL1AnU7TxFHeX39_GCf6jQ8_8lI-h" target="_blank" rel="noopener" class="media-card" data-reveal>
+        <div class="icon"><i class="fas fa-chart-line"></i></div>
+        <h4>Our Impact</h4>
+        <p>Reach, milestones &amp; measurable outcomes of ISKM's worldwide service.</p>
+        <span class="arrow">Open folder <i class="fas fa-arrow-up-right-from-square"></i></span>
+      </a>
+
+      <a href="https://drive.google.com/drive/folders/1SvDmrdCgQL_sRa-xDnBYaCxzptd2GbOP" target="_blank" rel="noopener" class="media-card" data-reveal data-reveal-delay="1">
+        <div class="icon"><i class="fas fa-award"></i></div>
+        <h4>Accolades</h4>
+        <p>Recognition, commendations &amp; community appreciations received over the years.</p>
+        <span class="arrow">View <i class="fas fa-arrow-up-right-from-square"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</div><!-- /media tab-panel -->
+
+<!-- Back to top -->
+<button class="back-top" id="backTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- ============================================
+     FOOTER (consistent with home page)
+     ============================================ -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <img src="images/logo.webp" alt="" style="width:48px;height:48px;border-radius:50%;border:2px solid var(--gold);object-fit:cover;" />
+          <div>
+            <span class="brand-name">Sri Krishna Mandir</span><br>
+            <span class="brand-tag" style="font-family:'Source Sans 3',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;">ISKM Singapore</span>
+          </div>
+        </div>
+        <p>A spiritual sanctuary in the heart of Geylang. All are welcome — at any hour, in any state.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/iskm.sg/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.facebook.com/iskm.sg" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://chat.whatsapp.com/C2RYKK1iU5t8Ep407DIwRg" target="_blank" rel="noopener" aria-label="WhatsApp Community"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="https://maps.app.goo.gl/744iqC4usUrTRmKj7" target="_blank" rel="noopener">No. 9 Lorong 29 Geylang<br>#03-02, Singapore 388065</a></li>
+          <li><a href="tel:+6562502280">+65 6250 2280</a></li>
+          <li><a href="mailto:contact@srikrishnamandir.org">contact@srikrishnamandir.org</a></li>
+          <li><a href="/contact">Contact form</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/#festivals">Festivals</a></li>
+          <li><a href="https://events.srikrishnamandir.org/weekend-love-feast">Weekend Love Feast</a></li>
+          <li><a href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener">Watch &amp; Learn</a></li>
+          <li><a href="https://srikrishnamandir.org/learn/blog/">Blog &amp; Articles</a></li>
+          <li><a href="https://srikrishnamandir.org/learn/readlist/">Readlist</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Get Involved</h4>
+        <ul>
+          <li><a href="https://srikrishnamandir.org/donate-now/">Donate</a></li>
+          <li><a href="/patron">Become a Patron</a></li>
+          <li><a href="https://srikrishnamandir.org/product/annadanam-seva/">Annadānam Sevā</a></li>
+          <li><a href="https://iskm-eshop.kyte.site/" target="_blank" rel="noopener">Books &amp; Shop</a></li>
+          <li><a href="https://srikrishnamandir.org/my-account/">My Account</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Sri Krishna Mandir Singapore. All rights reserved.</span>
+      <span style="font-family:'Playfair Display',serif;font-style:italic;">Hare Kṛṣṇa Hare Kṛṣṇa · Kṛṣṇa Kṛṣṇa Hare Hare · Hare Rāma Hare Rāma · Rāma Rāma Hare Hare</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================
+     MOBILE SUB-NAV
+     ============================================ -->
+<nav class="mobile-subnav" aria-label="Quick navigation">
+  <div class="mobile-subnav-inner">
+    <a href="/" class="subnav-item"><i class="fas fa-home"></i>Home</a>
+    <a href="/#festivals" class="subnav-item"><i class="far fa-calendar-alt"></i>Events</a>
+    <a href="https://srikrishnamandir.org/donate-now/" class="subnav-item donate"><i class="fas fa-heart"></i>Donate</a>
+    <a href="/patron" class="subnav-item"><i class="fas fa-hands-praying"></i>Patron</a>
+    <button class="subnav-item" id="moreBtn"><i class="fas fa-bars"></i>Menu</button>
+  </div>
+</nav>
+
+<!-- ============================================
+     MOBILE DRAWER
+     ============================================ -->
+<div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Mobile menu">
+  <div class="drawer-head">
+    <a href="/" class="brand-mini">
+      <img src="images/logo.webp" alt="" />
+      <span>ISKM Singapore</span>
+    </a>
+    <button class="drawer-close" id="drawerClose" aria-label="Close menu">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+  <nav class="drawer-nav" aria-label="Mobile primary">
+    <a href="/about" class="active" aria-current="page"><i class="far fa-circle-question"></i>About</a>
+    <a href="/#festivals"><i class="far fa-calendar"></i>Festivals</a>
+    <a href="https://events.srikrishnamandir.org/weekend-love-feast"><i class="fas fa-heart"></i>Weekend Love Feast</a>
+    <a href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener"><i class="fab fa-youtube"></i>Watch</a>
+    <a href="https://srikrishnamandir.org/learn/blog/"><i class="far fa-newspaper"></i>Learn</a>
+    <a href="https://iskm-eshop.kyte.site/" target="_blank" rel="noopener"><i class="fas fa-book"></i>Shop</a>
+    <a href="/patron"><i class="fas fa-hands-praying"></i>Become a Patron</a>
+    <a href="/contact"><i class="far fa-envelope"></i>Contact</a>
+    <a href="https://srikrishnamandir.org/my-account/"><i class="far fa-user"></i>My Account</a>
+  </nav>
+  <div class="drawer-foot">
+    <a href="https://srikrishnamandir.org/donate-now/" class="btn btn-primary">
+      <i class="fas fa-heart"></i> Donate Now
+    </a>
+    <div class="social-mini">
+      <a href="https://www.instagram.com/iskm.sg/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/iskm.sg" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://chat.whatsapp.com/C2RYKK1iU5t8Ep407DIwRg" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+</aside>
+
+<script>
+/* ====================================================================
+   INTERACTIONS — minimal, dignified per §9
+   ==================================================================== */
+
+// 1. Sticky header shadow toggle
+const header = document.getElementById('siteHeader');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 60) header.classList.add('scrolled');
+  else header.classList.add('scrolled'); // always show scrolled state on inner pages
+}, { passive: true });
+
+// 2. Scroll progress bar
+const progressEl = document.getElementById('scrollProgress');
+progressEl.classList.add('has-progress');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const max = h.scrollHeight - h.clientHeight;
+  const pct = max > 0 ? h.scrollTop / max : 0;
+  progressEl.style.setProperty('--scroll', pct);
+}, { passive: true });
+
+// 3. Scroll reveal
+const reveals = document.querySelectorAll('[data-reveal]');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -8% 0px' });
+reveals.forEach(el => io.observe(el));
+
+// 4. Auto-year in footer
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// 5. Mobile drawer
+const drawer = document.getElementById('drawer');
+const drawerBackdrop = document.getElementById('drawerBackdrop');
+const hamburgerBtn = document.getElementById('hamburgerBtn');
+const drawerClose = document.getElementById('drawerClose');
+const moreBtn = document.getElementById('moreBtn');
+function openDrawer() {
+  drawer.classList.add('open');
+  drawerBackdrop.classList.add('open');
+  drawer.setAttribute('aria-hidden', 'false');
+  hamburgerBtn.setAttribute('aria-expanded', 'true');
+  document.body.style.overflow = 'hidden';
+}
+function closeDrawer() {
+  drawer.classList.remove('open');
+  drawerBackdrop.classList.remove('open');
+  drawer.setAttribute('aria-hidden', 'true');
+  hamburgerBtn.setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+}
+hamburgerBtn.addEventListener('click', openDrawer);
+moreBtn.addEventListener('click', openDrawer);
+drawerClose.addEventListener('click', closeDrawer);
+drawerBackdrop.addEventListener('click', closeDrawer);
+drawer.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', closeDrawer));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
+
+// 6. Back-to-top button — visible after scrolling past hero
+const backTop = document.getElementById('backTop');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 600) backTop.classList.add('visible');
+  else backTop.classList.remove('visible');
+}, { passive: true });
+backTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// 7. Tabbed sections — switch panels, sync URL hash, resize globe on Worldwide
+const tabs = document.querySelectorAll('.about-tab');
+const panels = document.querySelectorAll('.tab-panel');
+const validTabs = ['founder', 'mission', 'worldwide', 'media'];
+function activateTab(id, opts = {}) {
+  if (!validTabs.includes(id)) id = 'founder';
+  tabs.forEach(t => {
+    const on = t.dataset.tab === id;
+    t.classList.toggle('active', on);
+    t.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+  panels.forEach(p => {
+    const on = p.dataset.panel === id;
+    p.classList.toggle('active', on);
+    if (on) p.removeAttribute('hidden'); else p.setAttribute('hidden', '');
+  });
+  if (opts.updateHash !== false) {
+    history.replaceState(null, '', '#' + id);
+  }
+  if (opts.scroll !== false) {
+    const tabBar = document.querySelector('.about-tabs');
+    if (tabBar) {
+      const headerH = document.querySelector('.header').offsetHeight;
+      window.scrollTo({ top: tabBar.offsetTop - headerH - 10, behavior: 'smooth' });
+    }
+  }
+  // If switching to Worldwide, ensure the globe canvas resizes to its container
+  if (id === 'worldwide' && window.iskmGlobeResize) {
+    setTimeout(window.iskmGlobeResize, 80);
+  }
+}
+tabs.forEach(btn => {
+  btn.addEventListener('click', () => activateTab(btn.dataset.tab));
+});
+// Honor URL hash on load
+(function initialTab() {
+  const hash = (location.hash || '').replace('#', '').toLowerCase();
+  if (validTabs.includes(hash)) activateTab(hash, { scroll: false, updateHash: false });
+})();
+</script>
+
+<!-- ============================================
+     INTERACTIVE 3D GLOBE
+     ============================================ -->
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+<script type="importmap">
+{
+  "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" }
+}
+</script>
+<script type="module">
+import * as THREE from 'three';
+
+/* ─── ISKM CENTERS ─── */
+const LOCATIONS = [
+  { id:'sg', city:'Singapore', country:'Singapore', flag:'🇸🇬', lat:1.3521, lon:103.8198, hq:true,
+    role:'Global Headquarters · Geylang',
+    desc:'The main administrative and spiritual headquarters for the worldwide ISKM family.',
+    address: 'No. 9 Lorong 29 Geylang, #03-02, Singapore 388065',
+    phone:'+65 6250 2280',
+    email:'admin@srikrishnamandir.org',
+    website:'https://sg.iskm.world',
+    facebook:'https://www.facebook.com/iskm.sg' },
+
+  { id:'my', city:'Malaysia', country:'Malaysia', flag:'🇲🇾', lat:1.7381, lon:103.9000,
+    role:'2 centers · Johor',
+    desc:'A rural eco-farming community in Kota Tinggi plus a preaching center in Johor Bahru.',
+    centers: [
+      { name:'Kota Tinggi · Malaya Giri Dham Farm',
+        address:'PTD 593 Jalan Ria, Desa Makmur, 81900 Johor',
+        phone:'+60 19 943 1245',
+        facebook:'https://facebook.com/skm.mgd' },
+      { name:'Johor Bahru · Ulu Tiram',
+        address:'Taman Bestari Indah, Ulu Tiram, Johor',
+        phone:'+60 12 709 3135' },
+    ] },
+
+  { id:'cn', city:'Guangzhou', country:'China', flag:'🇨🇳', lat:23.1291, lon:113.2644,
+    role:'Outreach Center · Haizhu',
+    desc:'A localized outreach and contact group serving devotees in southern China.',
+    address: 'RM 1002, No. 2 Shenglong St, Nanzhou Rd, Haizhu District, Guangzhou',
+    phone:'+86 1360 0070 490',
+    email:'nitaiouellet@gmail.com',
+    youtube:'https://www.youtube.com/channel/UCyPssD08hQOXTVjJeHD1YpA' },
+
+  { id:'in', city:'India', country:'India', flag:'🇮🇳', lat:11.9416, lon:79.8083,
+    role:'3 centers · South & East India',
+    desc:'Publishing &amp; outreach across Pondicherry, Andhra Pradesh and Odisha.',
+    centers: [
+      { name:'Puducherry',
+        address:'RS No. 54/3, Koodappakkam Village, Pathukannu Main Road, Pondicherry 605502',
+        phone:'+91 80565 13859',
+        email:'skm.pondy@gmail.com',
+        facebook:'https://www.facebook.com/iskm.pondy' },
+      { name:'Amalapuram',
+        address:'#1-16, Nallacheruvu, Inavilli Mandal, East Godavari, Andhra Pradesh 533241',
+        phone:'+91 77020 10653' },
+      { name:'Soro · Balasore',
+        address:'Sri Jagannatha Mandir, Kharida, Uttareswar, Soro 756045, Odisha',
+        phone:'+91 94385 67165' },
+    ] },
+
+  { id:'ph', city:'Quezon City', country:'Philippines', flag:'🇵🇭', lat:14.6760, lon:121.0437,
+    role:'Student Outreach Hub · Metro Manila',
+    desc:'A vibrant hub focused on student outreach, kīrtana, and community gatherings.',
+    address: '23 Scout Reyes Street, Barangay Laging Handa, Quezon City 1103',
+    phone:'+63 9063 5755 32',
+    email:'vrajakishore.das@gmail.com',
+    facebook:'https://facebook.com/skm.phils' },
+
+  { id:'au', city:'Mapleton', country:'Australia', flag:'🇦🇺', lat:-26.6125, lon:152.8634,
+    role:'Free Food Distribution · Queensland',
+    desc:'A community center on the Sunshine Coast Hinterland running free prasādam distribution programs.',
+    address: '68 Devils Elbow, Curramore, Sunshine Coast Hinterland, QLD 4552',
+    phone:'+61 473 439 405',
+    email:'info@iskm.com.au',
+    facebook:'https://www.facebook.com/iskmaus/' },
+
+  { id:'bd', city:'Mymensingh', country:'Bangladesh', flag:'🇧🇩', lat:24.7563, lon:90.4264,
+    role:'Temple · Hapania',
+    desc:'A devotee community serving local devotees across Bangladesh.',
+    address: 'Sri Krishna Mandir, Hapania, Dhanikhola, Trishaw, Mymensingh',
+    phone:'+88 171 235 6619' },
+
+  { id:'us', city:'United States', country:'United States', flag:'🇺🇸', lat:39.5, lon:-98.5,
+    role:'4 centers',
+    desc:'Centers across Texas, Washington, New Jersey and California.',
+    centers: [
+      { name:'Dallas, TX',
+        address:'8568 Warren Parkway, Apt-925, Frisco, TX',
+        phone:'+1 972 654 1360',
+        email:'iskmdallas@gmail.com',
+        instagram:'https://www.instagram.com/iskmdallas/' },
+      { name:'Spokane, WA',
+        address:'3626 E51 Ave, A306, Spokane, WA 99223',
+        phone:'+1 206 551 9161',
+        email:'mettuvc@gmail.com' },
+      { name:'New Jersey',
+        phone:'+1 848 382 1575',
+        email:'iskmnj@gmail.com',
+        instagram:'https://www.instagram.com/iskmnj/' },
+      { name:'Los Angeles, CA',
+        phone:'+1 949 519 7387',
+        email:'iskm.la@srikrishnamandir.org',
+        facebook:'https://www.facebook.com/iskm.usa.la',
+        instagram:'https://www.instagram.com/iskm.usa.la/',
+        telegram:'https://t.me/iskm_usa_la' },
+    ] },
+
+  { id:'ru', city:'Goryachy Klyuch', country:'Russia', flag:'🇷🇺', lat:44.6300, lon:39.1283,
+    role:'Krasnodar Krai',
+    desc:'A community center serving devotees in southern Russia.',
+    address: 'Goryachy Klyuch City, 11 Rucheynaya Street, Krasnodar Krai',
+    phone:'+7 918 98 98 921',
+    vk:'https://vk.com/iskmrussia' },
+];
+
+const wrap = document.querySelector('.globe-wrap');
+const stage = document.getElementById('globe-stage');
+const tipEl = document.getElementById('globeTip');
+const cardEl = document.getElementById('globeCard');
+const loadingEl = document.getElementById('globeLoading');
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
+const renderer = new THREE.WebGLRenderer({ antialias:true, alpha:true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+stage.appendChild(renderer.domElement);
+
+const R = 2.4;
+function resize(){
+  const w = wrap.clientWidth, h = wrap.clientHeight;
+  renderer.setSize(w, h);
+  camera.aspect = w / h;
+  const targetRadius = R * 1.18;
+  const vFovRad = camera.fov * Math.PI / 180;
+  const distV = targetRadius / Math.tan(vFovRad / 2);
+  const hFovRad = 2 * Math.atan(Math.tan(vFovRad / 2) * camera.aspect);
+  const distH = targetRadius / Math.tan(hFovRad / 2);
+  camera.position.set(0, 0, Math.max(distV, distH));
+  camera.updateProjectionMatrix();
+}
+window.addEventListener('resize', resize);
+window.iskmGlobeResize = resize;
+resize();
+
+const globe = new THREE.Group();
+scene.add(globe);
+
+/* Inner navy core */
+globe.add(new THREE.Mesh(
+  new THREE.SphereGeometry(R*0.997, 96, 96),
+  new THREE.MeshBasicMaterial({ color: 0x162d58 })
+));
+
+/* Depth shell — gives the sphere subtle illumination */
+globe.add(new THREE.Mesh(
+  new THREE.SphereGeometry(R*0.996, 96, 96),
+  new THREE.ShaderMaterial({
+    transparent:true, depthWrite:false,
+    uniforms:{ cNear:{value:new THREE.Color(0x2d4a7c)}, cFar:{value:new THREE.Color(0x0f1f3a)} },
+    vertexShader:`varying vec3 vN; varying vec3 vV;
+      void main(){
+        vec4 mv = modelViewMatrix * vec4(position,1.0);
+        vN = normalize(normalMatrix*normal);
+        vV = normalize(-mv.xyz);
+        gl_Position = projectionMatrix * mv;
+      }`,
+    fragmentShader:`varying vec3 vN; varying vec3 vV;
+      uniform vec3 cNear; uniform vec3 cFar;
+      void main(){
+        float f = max(dot(vN, vV), 0.0);
+        vec3 col = mix(cFar, cNear, pow(f, 1.6));
+        gl_FragColor = vec4(col, 1.0);
+      }`,
+  })
+));
+
+/* Graticule */
+const gratMat = new THREE.LineBasicMaterial({ color: 0xf4c96b, transparent:true, opacity:0.08 });
+function addLat(latDeg){
+  const pts=[]; const lat = latDeg*Math.PI/180;
+  const y = Math.sin(lat)*R*1.001;
+  const r = Math.cos(lat)*R*1.001;
+  for (let i=0;i<=160;i++){ const t=i/160*Math.PI*2; pts.push(new THREE.Vector3(Math.cos(t)*r, y, Math.sin(t)*r)); }
+  globe.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), gratMat));
+}
+function addLon(lonDeg){
+  const pts=[]; const lon = lonDeg*Math.PI/180;
+  for (let i=0;i<=128;i++){
+    const t = -Math.PI/2 + i/128*Math.PI;
+    const y = Math.sin(t)*R*1.001;
+    const r = Math.cos(t)*R*1.001;
+    pts.push(new THREE.Vector3(Math.cos(lon)*r, y, Math.sin(lon)*r));
+  }
+  globe.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), gratMat));
+}
+for (let lat=-60; lat<=60; lat+=15) addLat(lat);
+for (let lon=0; lon<360; lon+=15) addLon(lon);
+/* Equator emphasis */
+(function(){
+  const pts=[];
+  for (let i=0;i<=256;i++){ const t = i/256*Math.PI*2; pts.push(new THREE.Vector3(Math.cos(t)*R*1.003, 0, Math.sin(t)*R*1.003)); }
+  globe.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: 0xf4c96b, transparent:true, opacity:0.30 })));
+})();
+
+/* lat/lon → vec3
+   Three.js camera looks down -Z, screen-right is +X. For the map to read
+   the same way as a printed atlas (east = screen-right when looking at the
+   visible hemisphere), the X axis is negated. Longitude 0 → -X (screen-left),
+   longitude 90 → +Z (camera-facing), longitude 180 → +X (screen-right).
+   The fib sphere and isLand sampler use the matching convention below. */
+function ll(lat, lon, r=R){
+  const latR = lat * Math.PI / 180;
+  const lonR = lon * Math.PI / 180;
+  return new THREE.Vector3(
+    -r * Math.cos(latR) * Math.cos(lonR),
+     r * Math.sin(latR),
+     r * Math.cos(latR) * Math.sin(lonR)
+  );
+}
+
+/* HQ → centers arcs (placed after geography loads as well) */
+const HQ = LOCATIONS[0];
+const hqVec = ll(HQ.lat, HQ.lon, R);
+const arcs = {};
+LOCATIONS.forEach(L => {
+  if (L.id===HQ.id) return;
+  const a=hqVec, b=ll(L.lat,L.lon,R);
+  const mid = a.clone().add(b).multiplyScalar(0.5);
+  const lift = 1 + a.distanceTo(b)*0.42;
+  mid.setLength(R*lift);
+  const curve = new THREE.QuadraticBezierCurve3(a, mid, b);
+  const pts = curve.getPoints(80);
+  const ln = new THREE.Line(
+    new THREE.BufferGeometry().setFromPoints(pts),
+    new THREE.LineBasicMaterial({ color:0xf8a4c0, transparent:true, opacity:0.32 })
+  );
+  globe.add(ln);
+  arcs[L.id]=ln;
+});
+
+/* ─── REAL GEOGRAPHY using d3-geo + topojson ─── */
+async function placeContinentDots(){
+  try {
+    const world = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then(r => r.json());
+    const land = topojson.feature(world, world.objects.land);
+    const W = 1024, H = 512;
+    const off = document.createElement('canvas');
+    off.width = W; off.height = H;
+    const ctx = off.getContext('2d');
+    const projection = d3.geoEquirectangular()
+      .translate([W/2, H/2])
+      .scale(W / (2 * Math.PI));
+    const pathGen = d3.geoPath(projection, ctx);
+    ctx.fillStyle = '#ffffff';
+    ctx.beginPath();
+    pathGen(land);
+    ctx.fill();
+    const data = ctx.getImageData(0, 0, W, H).data;
+    function isLand(lat, lon){
+      const x = Math.floor(((lon + 180) / 360) * W);
+      const y = Math.floor(((90 - lat) / 180) * H);
+      if (x < 0 || x >= W || y < 0 || y >= H) return false;
+      return data[(y * W + x) * 4 + 3] > 64;
+    }
+    function fib(n){
+      const pts=[]; const phi=Math.PI*(3-Math.sqrt(5));
+      for (let i=0;i<n;i++){ const y=1-(i/(n-1))*2; const r=Math.sqrt(1-y*y); const th=phi*i;
+        pts.push([Math.cos(th)*r, y, Math.sin(th)*r]); }
+      return pts;
+    }
+    const cGold = new THREE.Color(0xf4c96b);
+    const cGoldLight = new THREE.Color(0xf5d78e);
+    const cCream = new THREE.Color(0xfdf5ed);
+    const positions=[], colors=[];
+    for (const [x,y,z] of fib(16000)){
+      const lat = Math.asin(y)*180/Math.PI;
+      const lon = Math.atan2(z,-x)*180/Math.PI;
+      if (isLand(lat, lon)){
+        positions.push(x*R*1.005, y*R*1.005, z*R*1.005);
+        const mix = (y+1)/2;
+        const c = cGold.clone().lerp(cGoldLight, mix*0.4);
+        colors.push(c.r, c.g, c.b);
+      }
+    }
+    const dotGeo = new THREE.BufferGeometry();
+    dotGeo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+    dotGeo.setAttribute('color',    new THREE.Float32BufferAttribute(colors, 3));
+    globe.add(new THREE.Points(dotGeo, new THREE.PointsMaterial({
+      size: 0.024, vertexColors:true, sizeAttenuation:true, transparent:true, opacity:0.95,
+    })));
+
+    // Sparse cream sparkle for coastline brightness
+    const sparkPos=[], sparkCol=[];
+    for (const [x,y,z] of fib(4000)){
+      const lat = Math.asin(y)*180/Math.PI;
+      const lon = Math.atan2(z,-x)*180/Math.PI;
+      if (isLand(lat, lon) && Math.random() < 0.18){
+        sparkPos.push(x*R*1.012, y*R*1.012, z*R*1.012);
+        sparkCol.push(cCream.r, cCream.g, cCream.b);
+      }
+    }
+    const sg = new THREE.BufferGeometry();
+    sg.setAttribute('position', new THREE.Float32BufferAttribute(sparkPos, 3));
+    sg.setAttribute('color',    new THREE.Float32BufferAttribute(sparkCol, 3));
+    globe.add(new THREE.Points(sg, new THREE.PointsMaterial({
+      size: 0.013, vertexColors:true, sizeAttenuation:true, transparent:true, opacity:0.55,
+    })));
+
+    loadingEl.classList.add('hidden');
+  } catch (err) {
+    console.error('Globe geography failed to load:', err);
+    loadingEl.textContent = 'Globe unavailable';
+  }
+}
+placeContinentDots();
+
+/* Markers */
+const markers = [];
+LOCATIONS.forEach(L => {
+  const v = ll(L.lat, L.lon, R*1.005);
+  const up = v.clone().normalize();
+  const poleH = L.hq ? 0.42 : 0.26;
+  const poleGeo = new THREE.CylinderGeometry(0.006, 0.006, poleH, 10);
+  poleGeo.translate(0, poleH/2, 0);
+  const pole = new THREE.Mesh(poleGeo, new THREE.MeshBasicMaterial({ color: L.hq?0xf8a4c0:0xf4c96b, transparent:true, opacity:0.9 }));
+  pole.position.copy(v);
+  pole.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0), up);
+
+  const dot = new THREE.Mesh(
+    new THREE.SphereGeometry(L.hq?0.085:0.06, 20, 20),
+    new THREE.MeshBasicMaterial({ color: L.hq?0xf8a4c0:0xf4c96b, transparent:true })
+  );
+  dot.position.copy(up.clone().multiplyScalar(R + poleH));
+
+  const ring = new THREE.Mesh(
+    new THREE.RingGeometry(0.10, 0.13, 48),
+    new THREE.MeshBasicMaterial({ color: L.hq?0xf8a4c0:0xf4c96b, transparent:true, opacity:0.55, side:THREE.DoubleSide, depthWrite:false })
+  );
+  ring.position.copy(dot.position);
+
+  const pulse = new THREE.Mesh(
+    new THREE.RingGeometry(0.135, 0.14, 64),
+    new THREE.MeshBasicMaterial({ color: L.hq?0xf8a4c0:0xf4c96b, transparent:true, opacity:0.6, side:THREE.DoubleSide, depthWrite:false })
+  );
+  pulse.position.copy(dot.position);
+
+  globe.add(pole, dot, ring, pulse);
+  markers.push({ data:L, dot, ring, pulse, pole });
+});
+
+/* INTERACTION — initial view: roughly facing Singapore/SE Asia */
+let rotX = 0.05, rotY = -0.30;  // small offset from Singapore so auto-select animates in
+let targetRotX = rotX, targetRotY = rotY;
+let isDown=false, moved=false, last={x:0,y:0}, downAt=0;
+let autoRotate = true;
+
+const dom = renderer.domElement;
+const hintOverlay = document.getElementById('globeHintOverlay');
+let hintFaded = false;
+function fadeHint(){
+  if (hintFaded) return;
+  hintFaded = true;
+  if (hintOverlay) hintOverlay.classList.add('fade');
+}
+// Show the hint shortly after page load, then auto-fade after 8 s of no interaction
+setTimeout(() => { if (hintOverlay && !hintFaded) hintOverlay.classList.add('show'); }, 1600);
+setTimeout(() => fadeHint(), 9500);
+
+dom.addEventListener('pointerdown', (e) => {
+  isDown=true; moved=false; downAt=performance.now();
+  last.x=e.clientX; last.y=e.clientY;
+  autoRotate=false;
+  fadeHint();
+  dom.setPointerCapture(e.pointerId);
+});
+dom.addEventListener('pointermove', (e) => {
+  if (isDown){
+    const dx=(e.clientX-last.x)*0.006, dy=(e.clientY-last.y)*0.006;
+    if (Math.abs(e.clientX-last.x)+Math.abs(e.clientY-last.y) > 2) moved=true;
+    targetRotY += dx; targetRotX += dy;
+    targetRotX = Math.max(-1.2, Math.min(1.2, targetRotX));
+    last.x=e.clientX; last.y=e.clientY;
+  }
+  hoverHandle(e);
+});
+dom.addEventListener('pointerup', (e) => {
+  isDown=false;
+  const dt = performance.now()-downAt;
+  if (!moved && dt < 350) clickHandle(e);
+});
+dom.addEventListener('pointerleave', () => { isDown=false; tipEl.style.opacity=0; });
+
+const ray = new THREE.Raycaster();
+const mouseVec = new THREE.Vector2();
+function setMouse(e){
+  const r = dom.getBoundingClientRect();
+  mouseVec.x = ((e.clientX-r.left)/r.width)*2-1;
+  mouseVec.y = -((e.clientY-r.top)/r.height)*2+1;
+}
+let hoveredId=null;
+function hoverHandle(e){
+  setMouse(e);
+  ray.setFromCamera(mouseVec, camera);
+  const hits = ray.intersectObjects(markers.map(m=>m.dot));
+  const wrapRect = wrap.getBoundingClientRect();
+  if (hits.length){
+    const m = markers.find(mm => mm.dot===hits[0].object);
+    if (m){
+      hoveredId = m.data.id;
+      tipEl.textContent = m.data.city + (m.data.hq?' · HQ':'');
+      tipEl.style.left = (e.clientX - wrapRect.left) + 'px';
+      tipEl.style.top  = (e.clientY - wrapRect.top) + 'px';
+      tipEl.style.opacity = 1;
+      dom.style.cursor='pointer';
+      return;
+    }
+  }
+  hoveredId=null;
+  tipEl.style.opacity=0;
+  dom.style.cursor = isDown?'grabbing':'grab';
+}
+function clickHandle(e){
+  setMouse(e);
+  ray.setFromCamera(mouseVec, camera);
+  const hits = ray.intersectObjects(markers.map(m=>m.dot));
+  if (hits.length){
+    const m = markers.find(mm => mm.dot===hits[0].object);
+    if (m) selectMarker(m.data.id);
+  } else {
+    hideCard();
+  }
+}
+
+/* INFO CARD */
+let selectedId = null;
+const $gc = id => document.getElementById(id);
+
+function selectMarker(id){
+  const L = LOCATIONS.find(x=>x.id===id); if (!L) return;
+  selectedId = id;
+  autoRotate=false;
+  // With negated-X convention: rotY brings longitude to face the camera; rotX tilts for latitude.
+  targetRotY = (90 - L.lon) * Math.PI / 180;
+  targetRotX = Math.max(-1.0, Math.min(1.0, L.lat * Math.PI / 180));
+
+  $gc('gcFlag').textContent = L.flag;
+  $gc('gcCountry').textContent = L.country;
+  $gc('gcCity').textContent = L.city;
+  $gc('gcRole').textContent = L.role;
+  $gc('gcDesc').textContent = L.desc;
+  $gc('gcHq').innerHTML = L.hq ? '<div class="gc-hq-pill">Global Headquarters</div>' : '';
+  cardEl.classList.toggle('hq', !!L.hq);
+
+  // Helper to build contact pills from any object with phone/email/website/facebook/instagram/youtube/vk/whatsapp/telegram
+  function contactPills(o){
+    const out = [];
+    if (o.phone)    out.push(`<a class="gc-contact" href="tel:${o.phone.replace(/\s+/g,'')}" title="${o.phone}"><i class="fas fa-phone"></i>Call</a>`);
+    if (o.email)    out.push(`<a class="gc-contact" href="mailto:${o.email}" title="${o.email}"><i class="far fa-envelope"></i>Email</a>`);
+    if (o.website)  out.push(`<a class="gc-contact web" href="${o.website}" target="_blank" rel="noopener"><i class="fas fa-globe"></i>Website</a>`);
+    if (o.facebook) out.push(`<a class="gc-contact fb" href="${o.facebook}" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i>Facebook</a>`);
+    if (o.instagram)out.push(`<a class="gc-contact ig" href="${o.instagram}" target="_blank" rel="noopener"><i class="fab fa-instagram"></i>Instagram</a>`);
+    if (o.youtube)  out.push(`<a class="gc-contact" href="${o.youtube}" target="_blank" rel="noopener"><i class="fab fa-youtube"></i>YouTube</a>`);
+    if (o.telegram) out.push(`<a class="gc-contact" href="${o.telegram}" target="_blank" rel="noopener"><i class="fab fa-telegram"></i>Telegram</a>`);
+    if (o.vk)       out.push(`<a class="gc-contact vk" href="${o.vk}" target="_blank" rel="noopener"><i class="fab fa-vk"></i>VK</a>`);
+    if (o.whatsapp) out.push(`<a class="gc-contact wa" href="${o.whatsapp}" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i>WhatsApp</a>`);
+    return out.join('');
+  }
+
+  // Render either single-center body (address + contacts) OR multi-center sub-cards
+  const content = $gc('gcContent');
+  if (L.centers && L.centers.length) {
+    const subs = L.centers.map(c => `
+      <div class="gc-sub">
+        <h5 class="gc-sub-name">${c.name || ''}</h5>
+        ${c.address ? `<p class="gc-sub-addr">${c.address}</p>` : ''}
+        <div class="gc-sub-contacts">${contactPills(c)}</div>
+      </div>
+    `).join('');
+    content.innerHTML = `<div class="gc-subs">${subs}</div>`;
+  } else {
+    content.innerHTML = `
+      ${L.address ? `<div class="gc-address"><i class="fas fa-map-marker-alt"></i>${L.address}</div>` : ''}
+      <div class="gc-contacts">${contactPills(L)}</div>
+    `;
+  }
+
+  Object.entries(arcs).forEach(([aid, ln]) => {
+    ln.material.opacity = (aid===id) ? 0.85 : 0.18;
+  });
+
+  cardEl.classList.add('open');
+}
+function hideCard(){
+  selectedId = null;
+  cardEl.classList.remove('open');
+  Object.values(arcs).forEach(ln => ln.material.opacity = 0.32);
+}
+document.getElementById('gcClose').addEventListener('click', hideCard);
+window.addEventListener('keydown', (e) => { if (e.key==='Escape' && cardEl.classList.contains('open')) hideCard(); });
+
+/* ANIMATE */
+const clock = new THREE.Clock();
+function loop(){
+  const t = clock.getElapsedTime();
+
+  if (autoRotate && !isDown){ targetRotY += 0.0016; }
+  rotX += (targetRotX - rotX) * 0.085;
+  rotY += (targetRotY - rotY) * 0.085;
+  globe.rotation.x = rotX; globe.rotation.y = rotY;
+
+  let selectedScreenPos = null;
+  markers.forEach(m => {
+    const isSel = m.data.id===selectedId;
+    const isHov = m.data.id===hoveredId;
+    m.ring.lookAt(camera.position);
+    m.pulse.lookAt(camera.position);
+    m.dot.scale.setScalar(isSel?1.5:(isHov?1.2:1));
+    m.ring.scale.setScalar(isSel?1.55:(isHov?1.2:1));
+    const p = (Math.sin(t*2 + m.data.lat*0.05)+1)/2;
+    m.pulse.scale.setScalar(1 + p*0.9 + (isSel?0.2:0));
+    const baseP = isSel?0.7:0.4;
+    m.pulse.material.opacity = baseP * (1 - p*0.85);
+    const worldPos = m.dot.getWorldPosition(new THREE.Vector3());
+    const camDir = camera.position.clone().normalize();
+    const facing = worldPos.clone().normalize().dot(camDir);
+    const vis = THREE.MathUtils.smoothstep(facing, -0.1, 0.2);
+    m.dot.material.opacity   = vis;
+    m.ring.material.opacity  = (isSel?0.95:(isHov?0.75:0.5)) * vis;
+    m.pulse.material.opacity *= vis;
+    m.pole.material.opacity  = 0.9 * vis;
+    if (isSel && vis > 0.4){
+      const ndc = worldPos.clone().project(camera);
+      const wrapRect = wrap.getBoundingClientRect();
+      const sx = (ndc.x*0.5+0.5) * wrapRect.width;
+      const sy = (-ndc.y*0.5+0.5) * wrapRect.height;
+      selectedScreenPos = { x:sx, y:sy };
+    }
+  });
+
+  if (selectedScreenPos && cardEl.classList.contains('open')){
+    const offY = 30;
+    let x = selectedScreenPos.x;
+    let y = selectedScreenPos.y - offY;
+    const cw = cardEl.offsetWidth, ch = cardEl.offsetHeight;
+    const wrapRect = wrap.getBoundingClientRect();
+    const minX = cw/2 + 12, maxX = wrapRect.width - cw/2 - 12;
+    if (x<minX) x=minX; if (x>maxX) x=maxX;
+    if (y < ch + 20) y = ch + 20;
+    cardEl.style.left = x + 'px';
+    cardEl.style.top  = y + 'px';
+  }
+
+  renderer.render(scene, camera);
+  requestAnimationFrame(loop);
+}
+loop();
+
+// (No auto-open — the globe waits for the user to tap a marker.)
+
+window.addEventListener('resize', () => { setTimeout(resize, 50); });
+</script>
+
+</body>
+</html>

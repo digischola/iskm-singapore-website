@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact · Sri Krishna Mandir Singapore (ISKM)</title>
+<meta name="description" content="Get in touch with Sri Krishna Mandir Singapore. Address, transit, phone, email, WhatsApp, social — and a simple contact form. All are welcome." />
+
+<meta property="og:title" content="Contact · Sri Krishna Mandir Singapore (ISKM)" />
+<meta property="og:description" content="How to reach us, find us, and plan your first visit to ISKM Singapore in Geylang." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_SG" />
+
+<link rel="icon" href="images/logo.webp" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+<style>
+:root {
+  --navy:        #1e3a6e;
+  --navy-2:      #2d4a7c;
+  --navy-deep:   #162d58;
+  --gold:        #f4c96b;
+  --gold-light:  #f5d78e;
+  --gold-dark:   #c79a3a;
+  --pink:        #f8a4c0;
+  --pink-light:  #ffb6c1;
+  --pink-hover:  #f590b3;
+  --cream:       #fdf5ed;
+  --cream-warm:  #f9efe2;
+  --white:       #ffffff;
+  --text-dark:   #333333;
+  --text-muted:  #666666;
+  --text-light:  #999999;
+  --border:      #e5ded5;
+  --border-2:    #e0d8cf;
+  --border-3:    #eee8df;
+  --green:       #4caf50;
+  --red:         #d32f2f;
+  --r-6: 6px; --r-8: 8px; --r-10: 10px; --r-12: 12px; --r-16: 16px; --r-pill: 999px;
+  --sh-subtle: 0 1px 4px rgba(0,0,0,.04);
+  --sh-hover:  0 4px 24px rgba(0,0,0,.06);
+  --t-ui: .2s ease-out; --t-cta: .3s ease-out;
+  --container: 1200px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: 'Source Sans 3', system-ui, sans-serif;
+  font-size: 16px; line-height: 1.6;
+  color: var(--text-dark);
+  background: var(--cream);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700; line-height: 1.25;
+  color: var(--navy);
+  margin: 0 0 .4em;
+}
+.h-hero    { font-size: clamp(2.2rem, 4.6vw, 3.4rem); }
+.h-section { font-size: clamp(1.8rem, 3.5vw, 2.4rem); }
+.h-card    { font-size: 22px; font-weight: 600; }
+.eyebrow {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px; font-weight: 700;
+  letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--navy);
+  display: inline-block; margin-bottom: 14px;
+}
+.eyebrow .dot { color: var(--gold-dark); margin: 0 8px; }
+.italic-lead {
+  font-family: 'Playfair Display', serif;
+  font-style: italic; font-weight: 400;
+  font-size: 1.18rem; color: var(--text-muted);
+  line-height: 1.6;
+}
+.container { max-width: var(--container); margin: 0 auto; padding: 0 32px; }
+section { padding: 70px 0; position: relative; scroll-margin-top: 80px; }
+@media (max-width: 720px) {
+  .container { padding: 0 20px; }
+  section { padding: 50px 0; }
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: 8px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700; font-size: 14px; letter-spacing: .3px;
+  padding: 13px 24px;
+  border-radius: var(--r-8);
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background var(--t-cta), color var(--t-cta), border-color var(--t-cta);
+  white-space: nowrap;
+}
+.btn-primary { background: var(--pink); color: var(--navy); }
+.btn-primary:hover { background: var(--pink-hover); }
+.btn-secondary { background: var(--cream); color: var(--navy); border-color: var(--border); }
+.btn-secondary:hover { background: var(--cream-warm); }
+
+.skip-link {
+  position: absolute; left: -9999px; top: 0;
+  background: var(--navy); color: var(--white);
+  padding: 12px 18px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700; font-size: 13px;
+  text-decoration: none; border-radius: var(--r-8);
+  z-index: 9999;
+}
+.skip-link:focus { left: 16px; top: 16px; }
+
+.scroll-progress {
+  position: fixed; top: 0; left: 0; right: 0;
+  height: 3px; z-index: 100; pointer-events: none;
+}
+.scroll-progress::before {
+  content: ""; display: block; height: 100%; width: 100%;
+  background: linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 100%);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .15s linear;
+}
+.scroll-progress.has-progress::before { transform: scaleX(var(--scroll, 0)); }
+
+/* ============== HEADER ============== */
+.header {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 90; padding: 14px 0;
+  background: rgba(253,245,237,.94);
+  backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 1px 0 rgba(30,58,110,.08);
+  transition: padding var(--t-cta);
+}
+.header.scrolled { padding: 10px 0; }
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 28px;
+}
+.brand {
+  display: flex; align-items: center; gap: 12px;
+  text-decoration: none; color: inherit;
+}
+.brand img {
+  width: 44px; height: 44px;
+  border-radius: 50%; object-fit: cover;
+  border: 2px solid var(--gold);
+  flex-shrink: 0;
+}
+.brand-text { line-height: 1.1; }
+.brand-name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700; font-size: 18px;
+  color: var(--navy); display: block;
+}
+.brand-tag {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px; font-weight: 700;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--text-muted);
+}
+.nav { display: flex; align-items: center; gap: 30px; }
+.nav a {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14px; font-weight: 600;
+  color: var(--navy); text-decoration: none;
+  position: relative; padding: 4px 0;
+  transition: color var(--t-ui);
+}
+.nav a::after {
+  content: ""; position: absolute;
+  left: 0; right: 0; bottom: -3px;
+  height: 2px; background: var(--gold);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform var(--t-cta);
+}
+.nav a:hover::after { transform: scaleX(1); }
+.nav a.active { color: var(--navy); }
+.nav a.active::after { transform: scaleX(1); }
+
+.header-cta { display: flex; align-items: center; gap: 12px; }
+.icon-btn {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--white); border: 1px solid var(--border);
+  color: var(--navy);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: background var(--t-ui);
+  text-decoration: none;
+}
+.icon-btn:hover { background: var(--cream-warm); }
+.hamburger {
+  display: flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--white); border: 1px solid var(--border);
+  color: var(--navy); cursor: pointer;
+}
+
+/* ============== HERO ============== */
+.contact-hero {
+  position: relative;
+  padding: 140px 0 60px;
+  background:
+    radial-gradient(ellipse 80% 60% at 30% 30%, rgba(244,201,107,.06) 0%, transparent 60%),
+    linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 60%, var(--navy-2) 100%);
+  color: var(--white);
+  text-align: center;
+  overflow: hidden;
+}
+.contact-hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'%3E%3Cdefs%3E%3CradialGradient id='g' cx='50%25' cy='50%25' r='50%25'%3E%3Cstop offset='0%25' stop-color='%23f4c96b' stop-opacity='0.10'/%3E%3Cstop offset='100%25' stop-color='%23f4c96b' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='400' cy='400' r='380' fill='url(%23g)'/%3E%3Cg fill='none' stroke='%23f4c96b' stroke-width='0.6' opacity='0.20'%3E%3Ccircle cx='400' cy='400' r='150'/%3E%3Ccircle cx='400' cy='400' r='220'/%3E%3Ccircle cx='400' cy='400' r='290'/%3E%3Ccircle cx='400' cy='400' r='360'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 75% auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+.contact-hero-inner { position: relative; z-index: 2; max-width: 760px; margin: 0 auto; }
+.contact-hero .eyebrow { color: var(--gold-light); }
+.contact-hero h1 { color: var(--white); margin: 12px 0 8px; }
+.contact-hero h1 em {
+  display: block; font-style: italic; font-weight: 400;
+  color: var(--gold-light); font-size: .55em; margin-top: .25em;
+}
+.contact-hero .lede {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: rgba(255,255,255,.85);
+  margin: 0; line-height: 1.6;
+}
+
+/* ============== MAP + CHANNELS (2-COL) ============== */
+.reach { background: var(--cream); }
+.reach-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 32px;
+  align-items: stretch;
+}
+.reach-map {
+  border-radius: var(--r-16);
+  overflow: hidden;
+  box-shadow: var(--sh-subtle);
+  min-height: 420px;
+  background: var(--cream-warm);
+  position: relative;
+}
+.reach-map iframe { width: 100%; height: 100%; border: 0; display: block; min-height: 420px; }
+.reach-map .map-cta {
+  position: absolute; bottom: 18px; left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+.reach-channels {
+  background: var(--white);
+  border: 1px solid var(--border-3);
+  border-radius: var(--r-16);
+  padding: 36px 32px;
+  box-shadow: var(--sh-subtle);
+  display: flex; flex-direction: column;
+}
+.reach-channels h2 { font-size: clamp(1.4rem, 2.4vw, 1.8rem); margin-bottom: 6px; }
+.reach-channels .sub {
+  font-family: 'Playfair Display', serif;
+  font-style: italic; font-size: 14px;
+  color: var(--gold-dark); margin: 0 0 22px;
+}
+.channels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.channel {
+  display: flex; align-items: center; gap: 12px;
+  padding: 14px 14px;
+  border-radius: var(--r-10);
+  background: var(--cream-warm);
+  border: 1px solid var(--border-3);
+  text-decoration: none;
+  color: var(--text-dark);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: transform var(--t-cta), background var(--t-cta), border-color var(--t-cta);
+}
+.channel:hover {
+  transform: translateY(-2px);
+  background: var(--cream);
+  border-color: rgba(244,201,107,.4);
+  box-shadow: var(--sh-hover);
+}
+.channel .ic {
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+  flex-shrink: 0;
+  background: var(--gold);
+  color: var(--navy);
+}
+.channel.fb .ic   { background: #1877f2; color: #fff; }
+.channel.ig .ic   { background: linear-gradient(135deg, #f09433, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888); color: #fff; }
+.channel.yt .ic   { background: #ff0000; color: #fff; }
+.channel.wa .ic   { background: #25d366; color: #fff; }
+.channel.tg .ic   { background: #0088cc; color: #fff; }
+.channel .label   { display: block; }
+.channel .label .lbl { display: block; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted); font-weight: 700; line-height: 1.2; margin-bottom: 2px; }
+.channel .label .val { color: var(--navy); font-size: 13px; }
+
+@media (max-width: 900px) {
+  .reach-grid { grid-template-columns: 1fr; }
+  .reach-map { min-height: 300px; }
+  .reach-map iframe { min-height: 300px; }
+  .reach-channels { padding: 28px 22px; }
+  .channels { grid-template-columns: 1fr; }
+}
+@media (max-width: 540px) {
+  .reach-map { min-height: 260px; }
+  .reach-map iframe { min-height: 260px; }
+}
+
+/* ============== VISIT US — address + transit ============== */
+.visit-info { background: var(--cream-warm); }
+.visit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 22px;
+}
+.visit-card {
+  background: var(--white);
+  border: 1px solid var(--border-3);
+  border-radius: var(--r-12);
+  padding: 26px 24px;
+  box-shadow: var(--sh-subtle);
+}
+.visit-card .ic-h {
+  width: 42px; height: 42px;
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  color: var(--navy);
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+.visit-card h3 { font-size: 18px; margin: 0 0 10px; color: var(--navy); }
+.visit-card p { font-size: 14px; line-height: 1.6; color: var(--text-dark); margin: 0 0 .6em; }
+.visit-card .lines { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.visit-card .line {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 13px;
+}
+.visit-card .line .badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 28px; padding: 3px 8px;
+  border-radius: var(--r-6);
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700; font-size: 11px;
+  letter-spacing: .5px; text-transform: uppercase;
+}
+.visit-card .line .badge.ew { background: #009530; color: #fff; }   /* East West Line */
+.visit-card .line .badge.cc { background: #fa9e0d; color: #fff; }   /* Circle Line */
+.visit-card .line .badge.bus { background: var(--cream); color: var(--navy); border: 1px solid var(--border); }
+.visit-card .line span { color: var(--text-dark); line-height: 1.4; }
+.visit-card .routes {
+  display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px;
+}
+.visit-card .routes .route {
+  background: var(--cream); color: var(--navy);
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700; font-size: 11px;
+  padding: 3px 8px; border-radius: var(--r-6);
+  border: 1px solid var(--border);
+}
+@media (max-width: 900px) { .visit-grid { grid-template-columns: 1fr; } }
+
+/* ============== FIRST-TIME VISIT GUIDE ============== */
+.firsttime { background: var(--cream); }
+.firsttime-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 18px;
+}
+.ft-card {
+  background: var(--white);
+  border: 1px solid var(--border-3);
+  border-radius: var(--r-12);
+  padding: 24px 22px;
+  box-shadow: var(--sh-subtle);
+}
+.ft-card .num {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700; font-size: 28px;
+  color: var(--gold-dark);
+  display: block;
+  margin-bottom: 6px;
+  line-height: 1;
+}
+.ft-card h4 { font-size: 16px; color: var(--navy); margin: 0 0 6px; line-height: 1.25; }
+.ft-card p { font-size: 13px; color: var(--text-muted); margin: 0; line-height: 1.55; }
+@media (max-width: 900px) { .firsttime-inner { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 540px) { .firsttime-inner { grid-template-columns: 1fr; } }
+
+/* ============== CONTACT FORM ============== */
+.contact-form-section { background: var(--cream-warm); }
+.cf-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  background: var(--white);
+  border: 1px solid var(--border-3);
+  border-radius: var(--r-16);
+  padding: 44px 44px 40px;
+  box-shadow: var(--sh-subtle);
+}
+.cf-inner h2 { text-align: center; margin: 0 0 6px; }
+.cf-inner .cf-sub {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-style: italic; font-size: 15px;
+  color: var(--text-muted);
+  margin: 0 0 28px;
+}
+.cf-form { display: flex; flex-direction: column; gap: 14px; }
+.cf-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.cf-field { display: flex; flex-direction: column; gap: 6px; }
+.cf-field label {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 12px; font-weight: 700;
+  letter-spacing: .5px; color: var(--text-dark);
+}
+.cf-field input,
+.cf-field select,
+.cf-field textarea {
+  padding: 12px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--r-8);
+  background: var(--cream);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14.5px;
+  color: var(--text-dark);
+  outline: none;
+  transition: border-color var(--t-ui), box-shadow var(--t-ui);
+}
+.cf-field input::placeholder,
+.cf-field textarea::placeholder { color: #b5aea5; }
+.cf-field input:focus,
+.cf-field select:focus,
+.cf-field textarea:focus {
+  border-color: var(--navy);
+  box-shadow: 0 0 0 3px rgba(30,58,110,.08);
+}
+.cf-field textarea { resize: vertical; min-height: 120px; }
+.cf-form .submit-row {
+  text-align: center;
+  margin-top: 6px;
+}
+.cf-form .submit-row .btn-primary {
+  padding: 14px 36px;
+  font-size: 15px;
+}
+@media (max-width: 600px) {
+  .cf-inner { padding: 30px 22px 28px; }
+  .cf-form .row { grid-template-columns: 1fr; }
+}
+
+/* ============== FOOTER ============== */
+.footer {
+  background: var(--navy);
+  color: rgba(255,255,255,.78);
+  padding: 70px 0 30px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 50px;
+}
+.footer-brand { color: var(--white); }
+.footer-brand .brand-name { color: var(--white); }
+.footer-brand .brand-tag  { color: var(--gold); }
+.footer-brand p { font-size: 14px; line-height: 1.7; margin-top: 16px; }
+.footer h4 {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 11px; font-weight: 700;
+  letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--gold); margin: 0 0 18px;
+}
+.footer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.footer ul a {
+  color: rgba(255,255,255,.78); text-decoration: none;
+  font-size: 14px; transition: color var(--t-ui);
+}
+.footer ul a:hover { color: var(--gold-light); }
+.footer-bottom {
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,.1);
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 12px; color: rgba(255,255,255,.55);
+}
+.social { display: flex; gap: 10px; margin-top: 18px; }
+.social a {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: rgba(255,255,255,.08);
+  display: flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,.8); text-decoration: none;
+  transition: background var(--t-ui), color var(--t-ui);
+}
+.social a:hover { background: var(--gold); color: var(--navy); }
+@media (max-width: 1024px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 720px)  { .footer-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+/* ============== MOBILE SUB-NAV ============== */
+.mobile-subnav {
+  display: none;
+  position: fixed;
+  bottom: 12px; left: 12px; right: 12px;
+  z-index: 88;
+  background: rgba(30,58,110,.96);
+  backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid rgba(244,201,107,.2);
+  border-radius: 20px; padding: 8px;
+  box-shadow: 0 14px 40px rgba(22,45,88,.4);
+}
+.mobile-subnav-inner {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+}
+.subnav-item {
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  padding: 9px 4px;
+  border-radius: 14px;
+  color: rgba(255,255,255,.75);
+  text-decoration: none;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 10px; font-weight: 700;
+  letter-spacing: .5px; text-transform: uppercase;
+  gap: 3px;
+  background: transparent; border: none; cursor: pointer;
+}
+.subnav-item i { font-size: 16px; }
+.subnav-item.donate {
+  background: var(--pink); color: var(--navy);
+  transform: translateY(-10px);
+  box-shadow: 0 8px 18px rgba(248,164,192,.45);
+}
+.subnav-item.donate i { font-size: 18px; }
+.subnav-item:not(.donate):hover,
+.subnav-item:not(.donate).active {
+  background: rgba(244,201,107,.12);
+  color: var(--gold-light);
+}
+
+/* ============== MOBILE DRAWER ============== */
+.drawer-backdrop {
+  position: fixed; inset: 0; z-index: 110;
+  background: rgba(22,45,88,.55);
+  opacity: 0; pointer-events: none;
+  transition: opacity .3s var(--t-cta);
+  backdrop-filter: blur(2px);
+}
+.drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+.drawer {
+  position: fixed; top: 0; right: 0; bottom: 0;
+  width: min(320px, 86vw);
+  background: var(--cream); z-index: 120;
+  transform: translateX(100%);
+  transition: transform .35s var(--t-cta);
+  display: flex; flex-direction: column;
+  box-shadow: -10px 0 40px rgba(22,45,88,.18);
+}
+.drawer.open { transform: translateX(0); }
+.drawer-head {
+  padding: 22px 24px 18px;
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+}
+.drawer-head .brand-mini {
+  display: flex; align-items: center; gap: 12px; text-decoration: none;
+}
+.drawer-head img {
+  width: 36px; height: 36px;
+  border-radius: 50%; object-fit: cover;
+  border: 2px solid var(--gold);
+}
+.drawer-head .brand-mini span {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700; font-size: 16px;
+  color: var(--navy);
+}
+.drawer-close {
+  width: 36px; height: 36px;
+  border: none; background: transparent;
+  color: var(--navy); cursor: pointer;
+  border-radius: 50%; font-size: 18px;
+}
+.drawer-close:hover { background: rgba(30,58,110,.06); }
+.drawer-nav {
+  display: flex; flex-direction: column;
+  padding: 12px; flex: 1;
+}
+.drawer-nav a {
+  padding: 14px 16px; border-radius: var(--r-10);
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 15px; font-weight: 600;
+  color: var(--text-dark); text-decoration: none;
+  display: flex; align-items: center; gap: 12px;
+}
+.drawer-nav a i { color: var(--gold-dark); font-size: 14px; width: 18px; text-align: center; }
+.drawer-nav a:hover { background: rgba(244,201,107,.10); color: var(--navy); }
+.drawer-nav a.active { background: rgba(244,201,107,.16); color: var(--navy); }
+.drawer-foot {
+  padding: 18px 18px 22px;
+  border-top: 1px solid var(--border);
+  display: flex; flex-direction: column; gap: 10px;
+}
+.drawer-foot .btn-primary { width: 100%; padding: 14px; justify-content: center; }
+.drawer-foot .social-mini {
+  display: flex; justify-content: center; gap: 10px; margin-top: 6px;
+}
+.drawer-foot .social-mini a {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: rgba(30,58,110,.06);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--navy); text-decoration: none;
+}
+.drawer-foot .social-mini a:hover { background: var(--gold); color: var(--navy); }
+
+/* Reveal */
+[data-reveal] {
+  opacity: 0; transform: translateY(24px);
+  transition: opacity .8s var(--t-cta), transform .8s var(--t-cta);
+}
+[data-reveal].in { opacity: 1; transform: translateY(0); }
+[data-reveal-delay="1"] { transition-delay: .08s; }
+[data-reveal-delay="2"] { transition-delay: .16s; }
+[data-reveal-delay="3"] { transition-delay: .24s; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 1024px) { .contact-hero { padding: 110px 0 50px; } }
+@media (max-width: 720px) {
+  body { padding-bottom: 80px; }
+  .nav { display: none; }
+  .header-cta .btn { display: none; }
+  .mobile-subnav { display: block; }
+  .contact-hero { padding: 80px 0 40px; }
+  .header { padding: 8px 0; }
+  .header.scrolled { padding: 6px 0; }
+  .brand img { width: 36px; height: 36px; }
+  .brand-name { font-size: 15px; }
+  .brand-tag { font-size: 9px; }
+  .icon-btn, .hamburger { width: 36px; height: 36px; }
+}
+</style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header scrolled" id="siteHeader">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="Sri Krishna Mandir Home">
+      <img src="images/logo.webp" alt="Sri Krishna Mandir ISKM Singapore logo" />
+      <div class="brand-text">
+        <span class="brand-name">Sri Krishna Mandir</span>
+        <span class="brand-tag">ISKM Singapore</span>
+      </div>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/about">About</a>
+      <a href="/#festivals">Festivals</a>
+      <a href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener">Watch</a>
+      <a href="https://srikrishnamandir.org/learn/blog/">Learn</a>
+      <a href="https://iskm-eshop.kyte.site/" target="_blank" rel="noopener">Shop</a>
+      <a href="https://srikrishnamandir.org/donate-now/">Donate</a>
+      <a href="/contact" class="active" aria-current="page">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a href="https://srikrishnamandir.org/my-account/" class="icon-btn" aria-label="My account"><i class="far fa-user"></i></a>
+      <a href="https://srikrishnamandir.org/donate-now/" class="btn btn-primary">Donate</a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="contact-hero" id="main-content">
+  <div class="container contact-hero-inner">
+    <span class="eyebrow">Get in touch <span class="dot">·</span> Geylang, Singapore</span>
+    <h1 class="h-hero">
+      Need help? Come find us.
+      <em>We'd love to hear from you.</em>
+    </h1>
+    <p class="lede">Reach us by phone, email, or just walk in. Our doors are open daily — no appointment needed.</p>
+  </div>
+</section>
+
+<!-- ============ MAP + CHANNELS ============ -->
+<section class="reach">
+  <div class="container">
+    <div class="reach-grid">
+
+      <!-- Map -->
+      <div class="reach-map" data-reveal>
+        <iframe
+          src="https://www.google.com/maps?q=International+Sri+Krishna+Mandir+ISKM+Singapore&hl=en&z=17&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Sri Krishna Mandir Singapore — Google Maps"></iframe>
+        <div class="map-cta">
+          <a href="https://maps.app.goo.gl/744iqC4usUrTRmKj7" target="_blank" rel="noopener" class="btn btn-primary">
+            <i class="fas fa-location-arrow"></i> Get Directions
+          </a>
+        </div>
+      </div>
+
+      <!-- Channels -->
+      <div class="reach-channels" data-reveal data-reveal-delay="1">
+        <span class="eyebrow">Reach Us</span>
+        <h2 class="h-section">Pick a channel.</h2>
+        <p class="sub">All routes lead to the same warm welcome.</p>
+
+        <div class="channels">
+          <a class="channel" href="tel:+6562502280">
+            <span class="ic"><i class="fas fa-phone"></i></span>
+            <span class="label">
+              <span class="lbl">Phone</span>
+              <span class="val">+65 6250 2280</span>
+            </span>
+          </a>
+          <a class="channel" href="mailto:contact@srikrishnamandir.org">
+            <span class="ic"><i class="far fa-envelope"></i></span>
+            <span class="label">
+              <span class="lbl">Email</span>
+              <span class="val">contact@…org</span>
+            </span>
+          </a>
+          <a class="channel wa" href="https://chat.whatsapp.com/C2RYKK1iU5t8Ep407DIwRg" target="_blank" rel="noopener">
+            <span class="ic"><i class="fab fa-whatsapp"></i></span>
+            <span class="label">
+              <span class="lbl">WhatsApp</span>
+              <span class="val">Community group</span>
+            </span>
+          </a>
+          <a class="channel ig" href="https://www.instagram.com/iskm.sg/" target="_blank" rel="noopener">
+            <span class="ic"><i class="fab fa-instagram"></i></span>
+            <span class="label">
+              <span class="lbl">Instagram</span>
+              <span class="val">@iskm.sg</span>
+            </span>
+          </a>
+          <a class="channel fb" href="https://www.facebook.com/iskm.sg" target="_blank" rel="noopener">
+            <span class="ic"><i class="fab fa-facebook-f"></i></span>
+            <span class="label">
+              <span class="lbl">Facebook</span>
+              <span class="val">@iskm.sg</span>
+            </span>
+          </a>
+          <a class="channel yt" href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener">
+            <span class="ic"><i class="fab fa-youtube"></i></span>
+            <span class="label">
+              <span class="lbl">YouTube</span>
+              <span class="val">@iskmtv</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT US — Address + Transit + Hours ============ -->
+<section class="visit-info">
+  <div class="container">
+    <div style="text-align:center; max-width:680px; margin:0 auto 40px;" data-reveal>
+      <span class="eyebrow">Visit Us <span class="dot">·</span> ISKM Singapore</span>
+      <h2 class="h-section">Plan your trip.</h2>
+      <p class="italic-lead" style="margin:0 auto;">A short walk from Aljunied MRT (EW9) or Paya Lebar MRT (CC9/EW9). All are welcome.</p>
+    </div>
+
+    <div class="visit-grid">
+
+      <div class="visit-card" data-reveal>
+        <div class="ic-h"><i class="fas fa-map-marker-alt"></i></div>
+        <h3>Address</h3>
+        <p>No. 9 Lorong 29 Geylang<br />#03-02, Singapore 388065</p>
+        <a href="https://maps.app.goo.gl/744iqC4usUrTRmKj7" target="_blank" rel="noopener" style="font-family:'Source Sans 3',sans-serif; font-size:12px; font-weight:700; color:var(--navy); text-decoration:none; letter-spacing:1px; text-transform:uppercase; border-bottom:1px solid var(--gold); padding-bottom:2px; margin-top:6px; display:inline-block;">Open in Maps <i class="fas fa-arrow-up-right-from-square" style="font-size:10px; margin-left:4px;"></i></a>
+      </div>
+
+      <div class="visit-card" data-reveal data-reveal-delay="1">
+        <div class="ic-h"><i class="fas fa-train"></i></div>
+        <h3>By MRT</h3>
+        <p>A short 5-7 minute walk from either station.</p>
+        <div class="lines">
+          <div class="line">
+            <span class="badge ew">EW9</span>
+            <span>Aljunied · East-West Line</span>
+          </div>
+          <div class="line">
+            <span class="badge cc">CC9</span>
+            <span>Paya Lebar · Circle/EW Line</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="visit-card" data-reveal data-reveal-delay="2">
+        <div class="ic-h"><i class="fas fa-bus"></i></div>
+        <h3>By Bus</h3>
+        <p>Two stops are within a 2-3 minute walk:</p>
+        <div class="lines">
+          <div class="line"><span class="badge bus">B10</span><span>Sims Ave (Bef Geylang East Ave 2)</span></div>
+          <div class="line"><span class="badge bus">B10</span><span>Geylang Road (Aft Lor 28 Geylang)</span></div>
+        </div>
+        <div class="routes">
+          <span class="route">2</span><span class="route">13</span><span class="route">21</span>
+          <span class="route">26</span><span class="route">40</span><span class="route">51</span>
+          <span class="route">67</span><span class="route">853C</span><span class="route">NR7</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIRST-TIME VISIT GUIDE ============ -->
+<section class="firsttime">
+  <div class="container">
+    <div style="text-align:center; max-width:680px; margin:0 auto 40px;" data-reveal>
+      <span class="eyebrow">Your First Visit</span>
+      <h2 class="h-section">First time? It's simple.</h2>
+      <p class="italic-lead" style="margin:0 auto;">A gentle walkthrough so you arrive comfortable. No previous experience needed.</p>
+    </div>
+
+    <div class="firsttime-inner">
+      <div class="ft-card" data-reveal>
+        <span class="num">01</span>
+        <h4>Anytime is okay</h4>
+        <p>Doors open daily. Drop in for ārati, scripture class, or just for stillness. No booking needed.</p>
+      </div>
+      <div class="ft-card" data-reveal data-reveal-delay="1">
+        <span class="num">02</span>
+        <h4>Wear what's comfortable</h4>
+        <p>No dress code. Modest, easy-to-sit-in clothing recommended. Shoes come off at the temple hall entrance.</p>
+      </div>
+      <div class="ft-card" data-reveal data-reveal-delay="2">
+        <span class="num">03</span>
+        <h4>Sit, sing, listen</h4>
+        <p>Kīrtana is participatory — clap along or just listen. Bhāgavatam classes are in English. All welcome.</p>
+      </div>
+      <div class="ft-card" data-reveal data-reveal-delay="3">
+        <span class="num">04</span>
+        <h4>Stay for prasādam</h4>
+        <p>The Weekend Love Feast on Saturdays &amp; Sundays serves sanctified vegetarian food — free for all.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT FORM ============ -->
+<section class="contact-form-section">
+  <div class="container">
+    <div class="cf-inner" data-reveal>
+      <span class="eyebrow" style="text-align:center; display:block;">Send a Message</span>
+      <h2 class="h-section">Write to us.</h2>
+      <p class="cf-sub">We typically respond within 1–2 days.</p>
+      <form class="cf-form" id="contactForm" onsubmit="event.preventDefault(); alert('Hari bol! Your message has been received. We will respond within 1–2 days.');">
+        <div class="row">
+          <div class="cf-field">
+            <label for="cf-name">Name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="cf-field">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" name="email" placeholder="you@email.com" required />
+          </div>
+        </div>
+        <div class="row">
+          <div class="cf-field">
+            <label for="cf-reason">Reason</label>
+            <select id="cf-reason" name="reason" required>
+              <option value="">Choose a topic…</option>
+              <option>General enquiry</option>
+              <option>Donation / Sponsorship</option>
+              <option>Become a Patron</option>
+              <option>Festival / Event RSVP</option>
+              <option>Volunteer with us</option>
+              <option>Press / Media enquiry</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="cf-field">
+            <label for="cf-phone">Phone <span style="color:var(--text-light);font-weight:400;">(optional)</span></label>
+            <input type="tel" id="cf-phone" name="phone" placeholder="+65 …" />
+          </div>
+        </div>
+        <div class="cf-field">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" placeholder="Tell us how we can help…" required></textarea>
+        </div>
+        <div class="submit-row">
+          <button type="submit" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <img src="images/logo.webp" alt="" style="width:48px;height:48px;border-radius:50%;border:2px solid var(--gold);object-fit:cover;" />
+          <div>
+            <span class="brand-name">Sri Krishna Mandir</span><br>
+            <span class="brand-tag" style="font-family:'Source Sans 3',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;">ISKM Singapore</span>
+          </div>
+        </div>
+        <p>A spiritual sanctuary in the heart of Geylang. All are welcome — at any hour, in any state.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/iskm.sg/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.facebook.com/iskm.sg" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://chat.whatsapp.com/C2RYKK1iU5t8Ep407DIwRg" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="https://maps.app.goo.gl/744iqC4usUrTRmKj7" target="_blank" rel="noopener">No. 9 Lorong 29 Geylang<br>#03-02, Singapore 388065</a></li>
+          <li><a href="tel:+6562502280">+65 6250 2280</a></li>
+          <li><a href="mailto:contact@srikrishnamandir.org">contact@srikrishnamandir.org</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/#festivals">Festivals</a></li>
+          <li><a href="https://events.srikrishnamandir.org/weekend-love-feast">Weekend Love Feast</a></li>
+          <li><a href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener">Watch &amp; Learn</a></li>
+          <li><a href="https://srikrishnamandir.org/learn/blog/">Blog &amp; Articles</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get Involved</h4>
+        <ul>
+          <li><a href="https://srikrishnamandir.org/donate-now/">Donate</a></li>
+          <li><a href="/patron">Become a Patron</a></li>
+          <li><a href="https://srikrishnamandir.org/product/annadanam-seva/">Annadānam Sevā</a></li>
+          <li><a href="https://iskm-eshop.kyte.site/" target="_blank" rel="noopener">Books &amp; Shop</a></li>
+          <li><a href="https://srikrishnamandir.org/my-account/">My Account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Sri Krishna Mandir Singapore. All rights reserved.</span>
+      <span style="font-family:'Playfair Display',serif;font-style:italic;">Hare Kṛṣṇa Hare Kṛṣṇa · Kṛṣṇa Kṛṣṇa Hare Hare · Hare Rāma Hare Rāma · Rāma Rāma Hare Hare</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MOBILE SUB-NAV ============ -->
+<nav class="mobile-subnav" aria-label="Quick navigation">
+  <div class="mobile-subnav-inner">
+    <a href="/" class="subnav-item"><i class="fas fa-home"></i>Home</a>
+    <a href="/#festivals" class="subnav-item"><i class="far fa-calendar-alt"></i>Events</a>
+    <a href="https://srikrishnamandir.org/donate-now/" class="subnav-item donate"><i class="fas fa-heart"></i>Donate</a>
+    <a href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener" class="subnav-item"><i class="fas fa-play-circle"></i>Watch</a>
+    <button class="subnav-item" id="moreBtn"><i class="fas fa-bars"></i>Menu</button>
+  </div>
+</nav>
+
+<!-- ============ MOBILE DRAWER ============ -->
+<div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Mobile menu">
+  <div class="drawer-head">
+    <a href="/" class="brand-mini">
+      <img src="images/logo.webp" alt="" />
+      <span>ISKM Singapore</span>
+    </a>
+    <button class="drawer-close" id="drawerClose" aria-label="Close menu"><i class="fas fa-times"></i></button>
+  </div>
+  <nav class="drawer-nav" aria-label="Mobile primary">
+    <a href="/about"><i class="far fa-circle-question"></i>About</a>
+    <a href="/#festivals"><i class="far fa-calendar"></i>Festivals</a>
+    <a href="https://events.srikrishnamandir.org/weekend-love-feast"><i class="fas fa-heart"></i>Weekend Love Feast</a>
+    <a href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener"><i class="fab fa-youtube"></i>Watch</a>
+    <a href="https://srikrishnamandir.org/learn/blog/"><i class="far fa-newspaper"></i>Learn</a>
+    <a href="https://iskm-eshop.kyte.site/" target="_blank" rel="noopener"><i class="fas fa-book"></i>Shop</a>
+    <a href="/patron"><i class="fas fa-hands-praying"></i>Become a Patron</a>
+    <a href="/contact" class="active" aria-current="page"><i class="far fa-envelope"></i>Contact</a>
+    <a href="https://srikrishnamandir.org/my-account/"><i class="far fa-user"></i>My Account</a>
+  </nav>
+  <div class="drawer-foot">
+    <a href="https://srikrishnamandir.org/donate-now/" class="btn btn-primary">
+      <i class="fas fa-heart"></i> Donate Now
+    </a>
+    <div class="social-mini">
+      <a href="https://www.instagram.com/iskm.sg/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.youtube.com/@iskmtv" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/iskm.sg" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://chat.whatsapp.com/C2RYKK1iU5t8Ep407DIwRg" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+</aside>
+
+<script>
+// Sticky header + scroll progress
+const progressEl = document.getElementById('scrollProgress');
+progressEl.classList.add('has-progress');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const max = h.scrollHeight - h.clientHeight;
+  progressEl.style.setProperty('--scroll', max > 0 ? h.scrollTop / max : 0);
+}, { passive: true });
+
+// Reveal animations
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.1, rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+
+// Year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Drawer
+const drawer = document.getElementById('drawer');
+const drawerBackdrop = document.getElementById('drawerBackdrop');
+const hamburgerBtn = document.getElementById('hamburgerBtn');
+const drawerClose = document.getElementById('drawerClose');
+const moreBtn = document.getElementById('moreBtn');
+function openDrawer() {
+  drawer.classList.add('open'); drawerBackdrop.classList.add('open');
+  drawer.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+function closeDrawer() {
+  drawer.classList.remove('open'); drawerBackdrop.classList.remove('open');
+  drawer.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+hamburgerBtn.addEventListener('click', openDrawer);
+moreBtn.addEventListener('click', openDrawer);
+drawerClose.addEventListener('click', closeDrawer);
+drawerBackdrop.addEventListener('click', closeDrawer);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
+</script>
+
+</body>
+</html>

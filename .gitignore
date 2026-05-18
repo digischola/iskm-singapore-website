@@ -1,0 +1,53 @@
+# macOS
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies (not used here, but defensive)
+node_modules/
+package-lock.json
+
+# Vercel
+.vercel/
+
+# Leftover empty folder from reorganization (macOS-protected on mount)
+Home Page/
+
+# Scratch / working docs — not part of the deployed site
+Homepage_Redesign_Rationale.docx
+Homepage_Redesign_Rationale.pdf
+about/About Us Layout & Content.docx
+about/Birth, Childhood & Youth.jpg
+about/Birth, Childhood & Youth.webp
+
+# Logs
+*.log
+
+# Scratch image originals in about/ (not referenced by the deployed HTML;
+# clean copies live in about/images/)
+about/*.jpg
+about/*.jpeg
+about/*.png
+about/*.docx
+about/*.pdf
+!about/images/**
+
+# Leftover from initial git init (macOS mount permissions)
+.git_OLD/
+
+# Local setup helper — not for the deployed site
+setup-repo.command
